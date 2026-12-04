@@ -113,15 +113,6 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
 .ann-date{font-size:0.67rem;color:var(--muted);margin-bottom:5px;display:flex;align-items:center;gap:4px}
 .ann-title{font-family:'Tajawal',sans-serif;font-size:1rem;font-weight:800;color:var(--navy);margin-bottom:8px}
 .ann-img{width:100%;max-height:200px;object-fit:cover;border-radius:8px;margin-bottom:8px}
-.hof-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.hof-card{background:linear-gradient(160deg,rgba(244,165,35,0.1),var(--bg2));border:1px solid rgba(244,165,35,0.3);border-radius:14px;padding:12px;text-align:center}
-.hof-icon{font-size:1.3rem;margin-bottom:2px}
-.hof-title{font-size:0.68rem;font-weight:800;color:var(--muted);margin-bottom:8px}
-.hof-avatar{width:52px;height:52px;border-radius:50%;background:#dde8f5;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin:0 auto 6px;overflow:hidden}
-.hof-avatar img{width:100%;height:100%;object-fit:cover}
-.hof-name{font-weight:700;font-size:0.82rem;color:var(--text)}
-.hof-score{font-size:0.9rem;margin-top:4px}
-.hof-empty{font-size:0.72rem;color:var(--muted);padding:10px 0}
 .perm-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
 .perm-item{display:flex;align-items:center;gap:6px;background:var(--bg2);border-radius:8px;padding:7px 8px;font-size:0.72rem}
 .perm-item input{width:15px;height:15px;flex-shrink:0}
@@ -135,6 +126,23 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
 .occasion-banner.show{display:block}
 .occasion-banner .ob-icons{font-size:1rem;letter-spacing:6px;opacity:0.85;margin-bottom:2px}
 .occasion-banner .ob-text{font-size:0.86rem}
+.hof-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.hof-card{background:linear-gradient(160deg,rgba(244,165,35,0.1),var(--bg2));border:1px solid rgba(244,165,35,0.3);border-radius:14px;padding:10px 10px 4px;text-align:right}
+.hof-wide{grid-column:1/-1}
+.hof-title{font-size:0.82rem;font-weight:800;color:var(--navy);margin-bottom:6px;padding-bottom:6px;border-bottom:1px solid rgba(244,165,35,0.35)}
+.hof-w{display:flex;align-items:center;gap:8px;padding:6px 0}
+.hof-w+.hof-w{border-top:1px dashed rgba(244,165,35,0.3)}
+.hof-av{width:40px;height:40px;border-radius:50%;background:#dde8f5;display:flex;align-items:center;justify-content:center;font-size:1.3rem;overflow:hidden;flex-shrink:0}
+.hof-av img{width:100%;height:100%;object-fit:cover}
+.hof-wi{min-width:0;flex:1}
+.hof-wn{font-weight:800;font-size:0.78rem;color:var(--text);line-height:1.35;word-break:break-word}
+.hof-ws{font-size:0.74rem;margin-top:2px}
+.hof-none{font-size:0.68rem;color:var(--muted)}
+.hof-sec{font-weight:800;color:var(--text);font-size:0.9rem;margin:18px 0 2px}
+.hof-note{font-size:0.7rem;color:var(--muted);margin-bottom:10px}
+.hof-empties{font-size:0.72rem;color:var(--muted);margin-top:12px;line-height:1.9;background:var(--bg2);border-radius:10px;padding:8px 10px}
+.stc{white-space:nowrap;font-weight:800}
+.stc-b{color:#b9770a}
 .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
 .cal-head{font-size:0.68rem;font-weight:800;color:var(--muted);text-align:center;padding:4px 0}
 .cal-cell{aspect-ratio:1;border-radius:8px;background:var(--bg2);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;border:1px solid var(--border);position:relative}
@@ -443,6 +451,7 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
 .nh-qlink.fb{color:#3b5998}
 .nh-qlink.wa{color:#25963f}
 .nh-qlink.yt{color:#e1142a}
+.nh-qlink.dl{color:#fff;background:linear-gradient(135deg,#1a3a6b,#2271b3)}
 
 /* Featured YouTube video card */
 .nh-yt-card{margin:0 16px 20px;background:linear-gradient(135deg,#1a1a1a,#2b2b2b);border-radius:20px;overflow:hidden;box-shadow:0 8px 26px rgba(0,0,0,.25);position:relative}
@@ -567,6 +576,7 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
     <div class="nh-leaders-row" id="leaderChips"></div>
 
     <div class="nh-quicklinks">
+      <a href="#" target="_blank" rel="noopener" id="appDlBtn" class="nh-qlink dl" style="display:none">📲 تحميل التطبيق (أندرويد)</a>
       <a href="https://www.facebook.com/share/1D5ER5nkCy/" target="_blank" class="nh-qlink fb">📘 صفحة المجموعة على فيسبوك</a>
       <a href="#" onclick="requestJoinGroup();return false;" class="nh-qlink wa">💬 طلب الانضمام لجروب الواتساب</a>
       <a href="https://youtube.com/@sealionscouts" target="_blank" class="nh-qlink yt">▶️ قناتنا على يوتيوب</a>
@@ -1360,6 +1370,14 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
                   <div class="pf full"><label>رابط صفحة فيسبوك الجهة المشرفة</label><input type="text" id="orgFbInput" placeholder="https://facebook.com/..."/></div>
                 </div>
                 <button class="sav-prof" onclick="saveOrgInfo()">💾 حفظ بيانات الجهة المشرفة</button>
+              </div>
+              <div class="card" style="margin-bottom:14px">
+                <div class="card-head">📲 رابط تحميل التطبيق</div>
+                <p style="font-size:0.72rem;color:var(--muted);margin-bottom:10px;line-height:1.7">حط رابط ثابت لملف التطبيق (APK)، مثلاً من GitHub Releases. زرار "تحميل التطبيق" بيظهر في الصفحة الرئيسية بس لما تحط الرابط، وسيبه فاضي لو عايز تخفيه</p>
+                <div class="pgrid">
+                  <div class="pf full"><label>رابط التحميل</label><input type="text" id="appDlInput" placeholder="https://github.com/.../releases/download/v1/app-release.apk"/></div>
+                </div>
+                <button class="sav-prof" onclick="saveAppDownload()">💾 حفظ رابط التحميل</button>
               </div>
               <div class="stgs">
                 <div class="stg-row"><div class="stg-ico">📲</div><div class="stg-info"><div class="stg-lbl">تثبيت التطبيق</div><div class="stg-desc">أضفه لشاشة الهوم</div></div><button class="stg-btn" onclick="doInstall()">تثبيت</button></div>
@@ -2643,15 +2661,14 @@ function memberAgeYears(m){
   const n=parseInt(String(m.age||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)),10);
   return isNaN(n)?null:n;
 }
-// الأشبال والزهرات: بيتفصلوا أولاد/بنات من سن 12 سنة أو من المرحلة الإعدادية، وقبل كده بيتقيّموا مع بعض
-function isSeparatedCub(m){
-  const age=memberAgeYears(m);
-  if(age!==null&&age>=12)return true;
-  return ['إعدادي','ثانوي','جامعي','خريج'].includes((m.grade||'').trim());
-}
-// فئات الأولاد والبنات فيها مدمجين: كل البراعم + الأشبال/الزهرات اللي أصغر من 12 وقبل الإعدادي
-function isMixedStage(m){
-  return m.role==='برعم'||((m.role==='شبل'||m.role==='زهرة')&&!isSeparatedCub(m));
+// التقسيم بالصفة الكشفية والنوع بس (من غير أي اعتبار للعمر): كل صفة لوحدها، والبراعم أولاد وبنات مع بعض
+function isMixedStage(m){return m.role==='برعم';}
+function rankLabel(r){return r==='مرشدة متقدم'?'مرشدة متقدمة':r;}
+// نجوم مختصرة في سطر واحد: ⭐5 +🌟8 (بدل ما نكرر الأيقونات وتتكسر على سطرين)
+function starsCompact(r,b){
+  r=r||0;b=b||0;
+  if(!r&&!b)return '—';
+  return `<span class="stc">⭐${r}${b?` <span class="stc-b">+🌟${b}</span>`:''}</span>`;
 }
 // نفس الفكرة لكن خاص بتقييم القيادة (عريف/مساعد عريف) - منفصل عن تقييم العضو العام
 function leaderBonusStarsOf(m){return Math.floor((m.leaderDegrees||0)/10);}
@@ -2780,53 +2797,49 @@ function renderRank(){
   const medals=['🥇','🥈','🥉'];
   const buildList=(list)=>{
     const ranked=[...list].map(m=>({...m,points:calcPoints(m)})).sort((a,b)=>b.points-a.points);
-    return ranked.map((m,i)=>{
+    let rank=0,prev=null;
+    return ranked.map(m=>{
+      if(prev===null||m.points<prev)rank++; // نفس النقاط = نفس المركز (ترتيب مشترك)
+      prev=m.points;
+      const top=rank<=3;
       const av=m.gender==='male'?'⛺':'🏕️';
-      const medal=i<3?medals[i]:`#${i+1}`;
-      return `<div style="display:flex;align-items:center;gap:12px;padding:12px;background:${i<3?'rgba(244,165,35,0.08)':'var(--bg2)'};border-radius:12px;margin-bottom:8px;border:1px solid ${i<3?'rgba(244,165,35,0.25)':'var(--border)'}">
-        <div style="font-size:${i<3?'1.4rem':'0.9rem'};font-weight:900;color:${i<3?'#f4a523':'var(--muted)'};min-width:32px;text-align:center">${medal}</div>
+      const medal=top?medals[rank-1]:`#${rank}`;
+      return `<div style="display:flex;align-items:center;gap:12px;padding:12px;background:${top?'rgba(244,165,35,0.08)':'var(--bg2)'};border-radius:12px;margin-bottom:8px;border:1px solid ${top?'rgba(244,165,35,0.25)':'var(--border)'}">
+        <div style="font-size:${top?'1.4rem':'0.9rem'};font-weight:900;color:${top?'#f4a523':'var(--muted)'};min-width:32px;text-align:center">${medal}</div>
         <div class="mav" style="width:40px;height:40px;flex-shrink:0">${m.imgUrl?`<img src="${esc(m.imgUrl)}" style="width:100%;height:100%;object-fit:cover;border-radius:50%"/>`:av}</div>
-        <div style="flex:1">
+        <div style="flex:1;min-width:0">
           <div style="font-weight:700;color:var(--text);font-size:0.88rem">${esc(m.name)}</div>
-          <div style="font-size:0.68rem;color:var(--muted)">${starsDisplay(m)} · 🏅${(m.badges||[]).length} · 📚${(m.courses||[]).length} · ✅${m.attendance||0} · ❌${m.absence||0}</div>
+          <div style="font-size:0.68rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:2px"><span style="white-space:nowrap">${starsCompact(m.rating||0,bonusStarsOf(m))}</span><span style="white-space:nowrap">🏅${(m.badges||[]).length}</span><span style="white-space:nowrap">📚${(m.courses||[]).length}</span><span style="white-space:nowrap">✅${m.attendance||0}</span><span style="white-space:nowrap">❌${m.absence||0}</span></div>
           ${(m.excellence||[]).length>0?`<div style="font-size:0.7rem;margin-top:4px">${(m.excellence||[]).join(' · ')}</div>`:''}
         </div>
         <div style="font-family:Tajawal,sans-serif;font-weight:900;font-size:1.1rem;color:var(--blue3)">${m.points}</div>
       </div>`;
     }).join('');
   };
-  // ترتيب الرتب الكشفية من الأعلى (الأكبر سنًا) للأقل، كل رتبة ليها ترتيبها المستقل (المركز الأول داخل رتبته مش بين الجميع)
-  const maleOrder=[...RANKS_M].reverse();   // خريج، جوال، كشاف متقدم، كشاف، شبل، برعم
-  const femaleOrder=[...RANKS_F].reverse(); // خريجة، جوالة، مرشدة متقدم، مرشدة، زهرة، برعم
+  const secHead=(t,color)=>`<div style="font-weight:800;color:${color||'var(--blue3)'};font-size:0.8rem;margin:14px 0 8px;padding-bottom:4px;border-bottom:1.5px solid var(--border)">🎖️ ${t}</div>`;
+  // ترتيب الصفات من الأعلى للأقل، وكل صفة لوحدها (المركز الأول داخل صفته مش بين الجميع)
+  const maleOrder=[...RANKS_M].reverse().filter(r=>r!=='برعم');   // خريج، جوال، كشاف متقدم، كشاف، شبل
+  const femaleOrder=[...RANKS_F].reverse().filter(r=>r!=='برعم'); // خريجة، جوالة، مرشدة متقدم، مرشدة، زهرة
   const buildByRank=(list,order)=>{
     let html='';
     order.forEach(rank=>{
       const group=list.filter(m=>m.role===rank);
       if(!group.length)return;
-      html+=`<div style="font-weight:800;color:var(--blue3);font-size:0.8rem;margin:14px 0 8px;padding-bottom:4px;border-bottom:1.5px solid var(--border)">🎖️ ${esc(rank)}</div>${buildList(group)}`;
+      html+=secHead(esc(rankLabel(rank)))+buildList(group);
     });
     const noRank=list.filter(m=>!m.role);
-    if(noRank.length){
-      html+=`<div style="font-weight:800;color:var(--muted);font-size:0.8rem;margin:14px 0 8px;padding-bottom:4px;border-bottom:1.5px solid var(--border)">🎖️ بدون رتبة محددة</div>${buildList(noRank)}`;
-    }
+    if(noRank.length)html+=secHead('بدون صفة محددة','var(--muted)')+buildList(noRank);
     return html;
   };
-  const separated=members.filter(m=>!isMixedStage(m));
-  const males=separated.filter(m=>m.gender==='male');
-  const females=separated.filter(m=>m.gender!=='male');
-  const mixed=members.filter(isMixedStage);
-  const buds=mixed.filter(m=>m.role==='برعم');
-  const youngCubs=mixed.filter(m=>m.role!=='برعم');
-  const mixedHeader=t=>`<div style="font-weight:800;color:var(--blue3);font-size:0.8rem;margin:14px 0 8px;padding-bottom:4px;border-bottom:1.5px solid var(--border)">🎖️ ${t}</div>`;
+  const males=members.filter(m=>!isMixedStage(m)&&m.gender==='male');
+  const females=members.filter(m=>!isMixedStage(m)&&m.gender!=='male');
+  const buds=members.filter(isMixedStage);
   el.innerHTML=`
-    <div style="font-weight:800;color:var(--text);font-size:0.9rem;margin-bottom:8px">👦 ترتيب الأولاد (منفصل حسب الرتبة الكشفية)</div>
+    <div style="font-weight:800;color:var(--text);font-size:0.9rem;margin-bottom:8px">👦 ترتيب الأولاد (كل صفة لوحدها)</div>
     ${males.length?buildByRank(males,maleOrder):'<div class="empty"><span>👦</span>لا يوجد أولاد بعد</div>'}
-    <div style="font-weight:800;color:var(--text);font-size:0.9rem;margin:16px 0 8px">👧 ترتيب البنات (منفصل حسب الرتبة الكشفية)</div>
+    <div style="font-weight:800;color:var(--text);font-size:0.9rem;margin:16px 0 8px">👧 ترتيب البنات (كل صفة لوحدها)</div>
     ${females.length?buildByRank(females,femaleOrder):'<div class="empty"><span>👧</span>لا يوجد بنات بعد</div>'}
-    ${mixed.length?`<div style="font-weight:800;color:var(--text);font-size:0.9rem;margin:16px 0 4px">👦👧 فئات مدمجة (أولاد وبنات معًا)</div>
-      <p style="font-size:0.68rem;color:var(--muted);margin-bottom:6px">البراعم، والأشبال والزهرات الأصغر من 12 سنة (أو قبل المرحلة الإعدادية) بيتقيّموا مع بعض</p>
-      ${youngCubs.length?mixedHeader('أشبال وزهرات (تحت 12 سنة)')+buildList(youngCubs):''}
-      ${buds.length?mixedHeader('براعم (أولاد وبنات)')+buildList(buds):''}`:''}
+    ${buds.length?`<div style="font-weight:800;color:var(--text);font-size:0.9rem;margin:16px 0 4px">👦👧 البراعم (أولاد وبنات معًا)</div>${buildList(buds)}`:''}
   `;
 }
 // ===== لوحة الأبطال - أوتوماتيك بالكامل، بتتحدث من غير أي تدخل يدوي =====
@@ -2837,77 +2850,55 @@ function topTied(list,scoreFn){
   list.forEach(m=>{const s=scoreFn(m);if(s>max)max=s;});
   return list.filter(m=>scoreFn(m)===max);
 }
+function topTiedPos(list,fn){return topTied(list.filter(x=>fn(x)>0),fn);}
 function renderHallOfFame(){
   const el=document.getElementById('hallOfFame');
   if(!el)return;
   if(!members.length){el.innerHTML='<div class="empty"><span>🏆</span>لسه مفيش بيانات كفاية</div>';return;}
-  // بطاقة بتعرض فايز واحد أو أكتر (عند التعادل) مع بعض في نفس الكارت
-  const card=(icon,title,winners,scoreTxtFn)=>{
-    if(!winners||!winners.length)return `<div class="hof-card"><div class="hof-icon">${icon}</div><div class="hof-title">${title}</div><div class="hof-empty">لا يوجد بعد</div></div>`;
-    return `<div class="hof-card">
-      <div class="hof-icon">${icon}</div>
-      <div class="hof-title">${title}</div>
-      ${winners.map(m=>{
-        const av=m.gender==='male'?'⛺':'🏕️';
-        return `<div style="margin-top:6px">
-          <div class="hof-avatar" style="width:42px;height:42px;font-size:1.3rem">${m.imgUrl?`<img src="${esc(m.imgUrl)}" loading="lazy"/>`:av}</div>
-          <div class="hof-name" style="font-size:0.76rem">${esc(m.name)}</div>
-          <div class="hof-score" style="font-size:0.82rem">${scoreTxtFn(m)}</div>
-        </div>`;
-      }).join('')}
-    </div>`;
+  const avatar=m=>m.imgUrl?`<img src="${esc(m.imgUrl)}" loading="lazy"/>`:(m.gender==='male'?'⛺':'🏕️');
+  const row=(av,name,stars)=>`<div class="hof-w"><div class="hof-av">${av}</div><div class="hof-wi"><div class="hof-wn">${esc(name)}</div><div class="hof-ws">${stars}</div></div></div>`;
+  const empties=[];
+  const card=(title,winners,starsFn)=>{
+    if(!winners.length){empties.push(title);return '';}
+    return `<div class="hof-card"><div class="hof-title">${esc(title)}</div>${winners.map(m=>row(avatar(m),m.name,starsFn(m))).join('')}</div>`;
   };
-  // أفضل عضو / عضوة (حسب النقاط العامة calcPoints) - بيدعم التعادل
+  // لو عدد الكروت فردي، آخر كارت ياخد العرض كله بدل ما يفضل لوحده
+  const fixOdd=arr=>{const a=arr.filter(Boolean);if(a.length%2===1)a[a.length-1]=a[a.length-1].replace('class="hof-card"','class="hof-card hof-wide"');return a;};
+  const mStars=m=>starsCompact(m.rating||0,bonusStarsOf(m));
+  const leaderStars=m=>{const r=m.leaderRating||0,b=leaderBonusStarsOf(m);return (r||b)?starsCompact(r,b):'<span class="hof-none">بدون تقييم قيادة</span>';};
   const males=members.filter(m=>m.gender==='male');
   const females=members.filter(m=>m.gender!=='male');
-  const bestMales=topTied(males,calcPoints);
-  const bestFemales=topTied(females,calcPoints);
-  // أفضل عريف / مساعد عريف (حسب تقييم القيادة المنفصل leaderScore) - بيدعم التعادل
   const aarifs=members.filter(m=>['عريف اول','عريف'].includes(m.position));
   const assistants=members.filter(m=>m.position==='مساعد عريف');
-  const bestAarifs=topTied(aarifs,leaderScore);
-  const bestAssistants=topTied(assistants,leaderScore);
-  // أفضل طليعة (حسب تقييم الطليعة المنفصل) - بيدعم التعادل
   const patrols=getDistinctPatrols();
-  const bestPatrolNames=topTied(patrols,patrolScore);
-  const patrolCard=(names)=>{
-    if(!names.length)return `<div class="hof-card"><div class="hof-icon">🏕️</div><div class="hof-title">أفضل طليعة</div><div class="hof-empty">لا يوجد بعد</div></div>`;
-    return `<div class="hof-card">
-      <div class="hof-icon">🏕️</div>
-      <div class="hof-title">أفضل طليعة</div>
-      ${names.map(name=>`<div style="margin-top:6px">
-        <div class="hof-avatar" style="width:42px;height:42px;font-size:1.3rem">${patrolRatings[pkey(name)]?.imgUrl?`<img src="${esc(patrolRatings[pkey(name)].imgUrl)}" loading="lazy"/>`:'🏕️'}</div>
-        <div class="hof-name" style="font-size:0.76rem">طليعة ${esc(name)}</div>
-        <div class="hof-score" style="font-size:0.82rem">${patrolStarsDisplay(name)}</div>
-      </div>`).join('')}
-    </div>`;
-  };
-  el.innerHTML=`<div class="hof-grid">
-    ${patrolCard(bestPatrolNames)}
-    ${card('🎖️','أفضل عريف',bestAarifs,m=>'⭐'.repeat(m.leaderRating||0)+'🌟'.repeat(leaderBonusStarsOf(m))||'—')}
-    ${card('🎖️','أفضل مساعد عريف',bestAssistants,m=>'⭐'.repeat(m.leaderRating||0)+'🌟'.repeat(leaderBonusStarsOf(m))||'—')}
-    ${card('👦','أفضل عضو',bestMales,starsDisplay)}
-    ${card('👧','أفضل عضوة',bestFemales,starsDisplay)}
-  </div>
-  <div style="font-weight:800;color:var(--text);font-size:0.86rem;margin:18px 0 4px">🏅 أبطال المراحل الكشفية</div>
-  <p style="font-size:0.68rem;color:var(--muted);margin-bottom:10px">شرط الدخول للوحة: 3 نجوم فأكثر (يدوية + تلقائية من الدرجات) و100 نقطة فأكثر في الترتيب العام. عند التعادل بيظهروا كلهم مع بعض. البراعم مدمجين (أولاد وبنات)، والأشبال والزهرات مدمجين تحت 12 سنة (أو قبل الإعدادي)</p>
-  <div class="hof-grid">
-    ${(()=>{
-      const eligible=m=>((m.rating||0)+bonusStarsOf(m))>=3&&calcPoints(m)>=100;
-      const groups=[];
-      [...RANKS_M].reverse().filter(r=>r!=='خريج'&&r!=='برعم').forEach(rank=>{
-        const cub=rank==='شبل';
-        groups.push({title:cub?`أفضل ${rank} (12 سنة فأكثر)`:`أفضل ${rank}`,test:m=>m.gender==='male'&&m.role===rank&&(!cub||isSeparatedCub(m))});
-      });
-      [...RANKS_F].reverse().filter(r=>r!=='خريجة'&&r!=='برعم').forEach(rank=>{
-        const cub=rank==='زهرة';
-        groups.push({title:cub?`أفضل ${rank} (12 سنة فأكثر)`:`أفضل ${rank}`,test:m=>m.gender!=='male'&&m.role===rank&&(!cub||isSeparatedCub(m))});
-      });
-      groups.push({title:'أفضل شبل / زهرة (تحت 12 سنة)',test:m=>(m.role==='شبل'||m.role==='زهرة')&&!isSeparatedCub(m)});
-      groups.push({title:'أفضل برعم (أولاد وبنات)',test:m=>m.role==='برعم'});
-      return groups.map(g=>card('🎖️',esc(g.title),topTied(members.filter(m=>g.test(m)&&eligible(m)),calcPoints),starsDisplay)).join('');
-    })()}
-  </div>`;
+  const bestPatrolNames=topTiedPos(patrols,patrolScore);
+  let patrolCard='';
+  if(bestPatrolNames.length){
+    patrolCard=`<div class="hof-card hof-wide"><div class="hof-title">أفضل طليعة</div>${bestPatrolNames.map(n=>{
+      const pr=patrolRatings[pkey(n)]||{};
+      const pb=patrolBonusStars(n),pst=(pr.rating||pb)?starsCompact(pr.rating||0,pb):'<span class="hof-none">درجات بدون نجوم</span>';
+      return row(pr.imgUrl?`<img src="${esc(pr.imgUrl)}" loading="lazy"/>`:'🏕️','طليعة '+n,pst);
+    }).join('')}</div>`;
+  }else empties.push('أفضل طليعة');
+  const topCards=fixOdd([
+    card('أفضل عريف',topTiedPos(aarifs,leaderScore),leaderStars),
+    card('أفضل مساعد عريف',topTiedPos(assistants,leaderScore),leaderStars),
+    card('أفضل عضو',topTiedPos(males,calcPoints),mStars),
+    card('أفضل عضوة',topTiedPos(females,calcPoints),mStars)
+  ]);
+  // أبطال الصفات: كل صفة لوحدها، والبراعم أولاد وبنات مع بعض - الشرط: 3 نجوم و100 نقطة
+  const eligible=m=>((m.rating||0)+bonusStarsOf(m))>=3&&calcPoints(m)>=100;
+  const groups=[];
+  [...RANKS_M].reverse().filter(r=>r!=='خريج'&&r!=='برعم').forEach(rank=>groups.push({title:`أفضل ${rankLabel(rank)}`,test:m=>m.gender==='male'&&m.role===rank}));
+  [...RANKS_F].reverse().filter(r=>r!=='خريجة'&&r!=='برعم').forEach(rank=>groups.push({title:`أفضل ${rankLabel(rank)}`,test:m=>m.gender!=='male'&&m.role===rank}));
+  groups.push({title:'أفضل برعم (أولاد وبنات)',test:m=>m.role==='برعم'});
+  const stageCards=fixOdd(groups.map(g=>card(g.title,topTied(members.filter(m=>g.test(m)&&eligible(m)),calcPoints),mStars)));
+  el.innerHTML=`
+    ${(patrolCard||topCards.length)?`<div class="hof-grid">${patrolCard}${topCards.join('')}</div>`:''}
+    <div class="hof-sec">🏅 أبطال الصفات الكشفية</div>
+    <div class="hof-note">الدخول للوحة: 3 نجوم فأكثر و100 نقطة فأكثر · عند التعادل بيظهر الكل</div>
+    ${stageCards.length?`<div class="hof-grid">${stageCards.join('')}</div>`:''}
+    ${empties.length?`<div class="hof-empties">لسه مفيش فايز في: ${empties.map(esc).join(' · ')}</div>`:''}`;
 }
 window.savProf=async function(id){
   const g=s=>document.getElementById(s+id)?.value||'';
@@ -4295,6 +4286,36 @@ function applyOrgInfo(d){
 }
 onSnapshot(doc(db,'meta','orgInfo'),snap=>{
   applyOrgInfo(snap.exists()?snap.data():{});
+});
+
+// ===== رابط تحميل التطبيق (بيحطه الأدمن، والزرار بيظهر في الصفحة الرئيسية) =====
+window.saveAppDownload=async function(){
+  let url=document.getElementById('appDlInput').value.trim();
+  if(url){
+    let u;
+    try{u=new URL(url);}catch(e){toast('الرابط مش صحيح ⚠️','err');return;}
+    if(u.protocol!=='https:'){toast('الرابط لازم يبدأ بـ https ⚠️','err');return;}
+    if(/X-Amz-(Signature|Expires)/i.test(url)){
+      toast('ده رابط مؤقت بينتهي بعد دقايق. ارفع الملف على GitHub Releases واستخدم الرابط الثابت ⚠️','err');return;
+    }
+    u.searchParams.delete('fbclid'); // فيسبوك بيضيفه تلقائيًا وممكن يبوّظ الروابط
+    url=u.toString();
+  }
+  await setDoc(doc(db,'meta','appDownload'),{url,updatedAt:serverTimestamp()});
+  toast(url?'تم حفظ رابط التحميل ✅':'تم إخفاء زرار التحميل','ok');
+};
+function applyAppDownload(url){
+  const ok=typeof url==='string'&&url.startsWith('https://');
+  const btn=document.getElementById('appDlBtn');
+  if(btn){
+    if(ok){btn.href=url;btn.style.display='';}
+    else{btn.style.display='none';}
+  }
+  const inp=document.getElementById('appDlInput');
+  if(inp&&document.activeElement!==inp)inp.value=ok?url:'';
+}
+onSnapshot(doc(db,'meta','appDownload'),snap=>{
+  applyAppDownload(snap.exists()?snap.data().url:'');
 });
 
 window.requestJoinGroup=function(){
