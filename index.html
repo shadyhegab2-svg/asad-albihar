@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#1a4a8a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="أسد البحار">
@@ -495,6 +495,64 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
 .nh-acc-avatar-edit img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #eaf1fa}
 .nh-acc-avatar-edit .nh-edit-badge{position:absolute;bottom:0;left:0;width:28px;height:28px;background:#3a7bd5;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;border:2px solid #fff}
 </style>
+
+<style id="sea-ui-v4">
+.nh-wrap{position:relative;background:radial-gradient(ellipse 190px 62px at 86% 126px,rgba(255,255,255,.38),transparent 70%),radial-gradient(ellipse 230px 72px at 10% 158px,rgba(255,255,255,.26),transparent 70%),linear-gradient(180deg,#08275a 0%,#104b9e 30%,#4aa3e4 62%,#a8dcf7 84%,#eaf6fe 100%);padding-bottom:16px}
+.nh-wrap::after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:26px;background-image:url('%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%201440%2070%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2C38%20C240%2C70%20480%2C6%20720%2C38%20C960%2C70%201200%2C6%201440%2C38%20L1440%2C70%20L0%2C70%20Z%27%20fill%3D%27%2523ffffff%27%20fill-opacity%3D%270.5%27%2F%3E%3Cpath%20d%3D%27M0%2C52%20C240%2C72%20480%2C30%20720%2C52%20C960%2C72%201200%2C30%201440%2C52%20L1440%2C70%20L0%2C70%20Z%27%20fill%3D%27%2523ffffff%27%20fill-opacity%3D%270.9%27%2F%3E%3C%2Fsvg%3E');background-repeat:repeat-x;background-size:auto 100%;pointer-events:none;z-index:0}
+.nh-wrap>*{position:relative;z-index:1}
+.nh-wrap>.nh-dropdown{position:absolute;z-index:500}
+.nh-topbar{padding:12px 16px 2px}
+.nh-topbar-title{flex:1;text-align:center;color:#fff;font-family:Tajawal,sans-serif;font-weight:900;font-size:clamp(.95rem,4.4vw,1.2rem);line-height:1.4;padding:0 8px;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+.nh-icon-btn{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4);box-shadow:none}
+.nh-logo-wrap{width:128px;height:128px}
+.nh-logo-circle{width:128px;height:128px;border:3px solid #f2b705}
+.nh-hero h1{color:#fff;text-shadow:0 2px 10px rgba(0,0,40,.45)}
+.nh-hero .nh-org{color:#ffe9a8;font-weight:700}
+.sea-place{color:#ffd166;font-weight:800;font-size:.84rem;margin-top:3px}
+.sea-slogan{display:inline-block;margin-top:11px;background:linear-gradient(135deg,#0a2a5e,#14509e);color:#fff;border:2px solid #f2b705;border-radius:50px;padding:7px 20px;font-weight:800;font-size:.84rem;box-shadow:0 4px 14px rgba(8,39,90,.4)}
+.nh-stat-card{border-radius:22px;border:2px solid #a9d6f5;background:linear-gradient(180deg,#ffffff,#eef7ff);box-shadow:0 6px 18px rgba(8,39,90,.18);padding:14px 12px}
+.nh-stat-icon{width:46px;height:46px;border-radius:50%;font-size:21px}
+.nh-meta-pill{background:rgba(255,255,255,.94)}
+.sea-leaders-title{text-align:center;margin:2px auto 2px;max-width:360px;background:linear-gradient(135deg,#0a2a5e,#14509e);color:#fff;border:2px solid #f2b705;border-radius:50px;padding:6px 16px;font-weight:800;font-size:.82rem;box-shadow:0 4px 12px rgba(8,39,90,.3)}
+.nh-leader-av{border:3px solid #7fc4ee;background:#fff}
+.nh-leader-name{color:#0d2b5c;background:rgba(255,255,255,.85);border-radius:50px;padding:2px 8px;font-size:.66rem}
+.nh-quicklinks{padding-bottom:30px}
+.nav{background:linear-gradient(135deg,#0a2a5e,#104b9e);border-bottom:3px solid #f2b705}
+.ntab{color:#cfe3f7}
+.ntab.on{color:#ffd166;background:rgba(255,255,255,.13);border-bottom-color:#ffd166}
+.ntab:hover:not(.on){color:#fff;background:rgba(255,255,255,.08)}
+.club-switch{background:rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.16)}
+.club-btn{background:rgba(255,255,255,.12);color:#dceefb;border-color:rgba(255,255,255,.35)}
+.club-btn.on{background:#f2b705;color:#08275a;border-color:#f2b705}
+.card{border-radius:20px;border-color:#cfe6f8}
+.ann{border-radius:18px}
+.sea-home{padding:2px 2px 4px}
+.sea-sec-title{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(135deg,#0a2a5e,#14509e);color:#fff;border-radius:50px;padding:9px 16px;margin:14px 0 10px;font-weight:800;font-size:.9rem;box-shadow:0 4px 14px rgba(8,39,90,.25)}
+.sea-sec-title.center{justify-content:center}
+.sea-sec-title button{background:#f2b705;color:#08275a;border:none;border-radius:50px;padding:4px 14px;font-family:Cairo,sans-serif;font-weight:800;font-size:.72rem;cursor:pointer}
+.sea-latest-card{background:#fff;border:2px solid #bfe0f7;border-radius:20px;overflow:hidden;box-shadow:0 6px 18px rgba(8,39,90,.14)}
+.sea-latest-img{width:100%;height:190px;object-fit:cover;display:block}
+.sea-latest-ph{display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,#7fc4ee,#f2e3b3)}
+.sea-latest-body{padding:14px 16px}
+.sea-latest-title{font-family:Tajawal,sans-serif;font-weight:900;font-size:1.05rem;color:#0d2b5c;line-height:1.5}
+.sea-latest-date{font-size:.74rem;color:#7a8a9a;margin-top:3px}
+.sea-latest-snippet{font-size:.83rem;color:#3a4a5a;line-height:1.9;margin-top:6px}
+.sea-latest-empty{background:#fff;border:2px dashed #bfe0f7;border-radius:20px;padding:22px;text-align:center;color:#7a8a9a;font-weight:700}
+.sea-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.sea-tile{background:linear-gradient(180deg,#ffffff,#eef7ff);border:2px solid #cfe9fb;border-radius:18px;padding:14px 6px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;font-family:Cairo,sans-serif;font-weight:800;font-size:.73rem;line-height:1.55;color:#0d2b5c;cursor:pointer;box-shadow:0 4px 12px rgba(8,39,90,.10);min-height:98px;text-align:center}
+.sea-tile:active{transform:scale(.97)}
+.sea-tile-icon{font-size:1.75rem;line-height:1}
+.sea-bottom-nav{display:none}
+@media(max-width:900px){
+.sea-bottom-nav{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:250;background:linear-gradient(180deg,#104b9e,#08275a);box-shadow:0 -4px 18px rgba(8,39,90,.35);padding-bottom:env(safe-area-inset-bottom)}
+.sea-btab{flex:1;background:none;border:none;color:#bcd6f2;font-family:Cairo,sans-serif;font-weight:800;font-size:.68rem;padding:8px 2px 7px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer}
+.sea-btab .sea-bicon{font-size:1.3rem;line-height:1.15}
+.sea-btab.on{color:#ffd166}
+.sea-btab.on .sea-bicon{transform:scale(1.14)}
+}
+@media(max-width:380px){.sea-tiles{grid-template-columns:repeat(2,1fr)}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
 </head>
 <body>
 
@@ -523,6 +581,7 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
   <div class="nh-wrap">
     <div class="nh-topbar">
       <button class="nh-icon-btn" id="hamburgerBtn" onclick="toggleHamMenu()">☰</button>
+      <div class="nh-topbar-title">مجموعة أسد البحار الكشفية والإرشادية</div>
       <button class="nh-icon-btn notif" id="bellBtn" onclick="toggleNotifPanel()">🔔</button>
     </div>
 
@@ -538,6 +597,13 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
       <button class="nh-dropdown-item" onclick="openAboutModal();toggleHamMenu()">ℹ️ عن المجموعة</button>
       <button class="nh-dropdown-item" onclick="openRightsModal();toggleHamMenu()">📜 حقوق الملكية</button>
       <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('admin')">🔐 دخول الإدارة</button>
+      <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('members')">👥 الأعضاء</button>
+      <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('patrolLeaders')">🎖️ العرفاء</button>
+      <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('register')">📝 تسجيل الانضمام</button>
+      <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('album')">📸 الألبوم</button>
+      <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('tasks')">📋 المهام</button>
+      <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('honor')">🏆 لوحة الشرف</button>
+      <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('rank')">📊 الترتيب</button>
     </div>
 
     <div class="nh-hero">
@@ -549,14 +615,16 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
       </div>
       <h1 id="homeTitle">مجموعة أسد البحار<br>للكشافة البحرية</h1>
       <p class="nh-org" id="orgNameLine1"></p>
+      <div class="sea-place">— شمال سيناء – العريش —</div>
+      <div><span class="sea-slogan" id="seaSlogan">أسد البحار لا يهاب الأخطار! 🦁</span></div>
     </div>
 
     <div class="nh-stats-row">
-      <button class="nh-stat-card" onclick="goTab('album')">
-        <div class="nh-stat-icon navy">🎯</div>
+      <button class="nh-stat-card" onclick="goTab('calendar')">
+        <div class="nh-stat-icon navy">📅</div>
         <div class="nh-stat-info">
           <div class="nh-num" id="cntEvents">0</div>
-          <div class="nh-lbl">فعاليات · اضغط للدخول</div>
+          <div class="nh-lbl" id="cntEventsLbl">فعالية قادمة</div>
         </div>
       </button>
       <button class="nh-stat-card" onclick="goTab('members')">
@@ -573,6 +641,7 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
       <div class="nh-meta-pill"><span id="hdrRatingNum" class="nh-accent">--</span> <span id="hdrStars" class="nh-stars">★★★★★</span> <span id="hdrRatingCount">(0)</span></div>
     </div>
 
+    <div class="sea-leaders-title" id="seaLeadersTitle">👥 قادة أسد البحار</div>
     <div class="nh-leaders-row" id="leaderChips"></div>
 
     <div class="nh-quicklinks">
@@ -695,6 +764,17 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
         <div style="font-size:1rem;font-weight:900;color:#fff;margin-bottom:8px">📅 تذكير بفعالية قادمة!</div>
         <div id="upcomingList" style="color:#e8f0fa;font-size:0.84rem;line-height:1.9"></div>
         <button onclick="sendEventReminder()" style="margin-top:10px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:8px 18px;color:#fff;font-family:Cairo,sans-serif;font-weight:700;font-size:0.8rem;cursor:pointer">📲 إرسال تذكير للأعضاء عبر واتساب</button>
+      </div>
+      <div class="sea-home">
+        <div class="sea-sec-title"><span>📢 أحدث أخبار المجموعة</span><button type="button" onclick="document.getElementById('annList').scrollIntoView({behavior:'smooth'})">المزيد ←</button></div>
+        <div id="seaLatestNews"><div class="sea-latest-empty">📭 جاري تحميل الأخبار...</div></div>
+        <div class="sea-sec-title center"><span>⭐ أنشطتنا الكشفية</span></div>
+        <div class="sea-tiles">
+          <button type="button" class="sea-tile" onclick="goTab('calendar')"><span class="sea-tile-icon">⚓</span><span>الأنشطة البحرية</span></button>
+          <button type="button" class="sea-tile" onclick="goTab('album')"><span class="sea-tile-icon">⛺</span><span>المخيمات والرحلات</span></button>
+          <button type="button" class="sea-tile" onclick="goTab('tasks')"><span class="sea-tile-icon">🩹</span><span>الإسعافات الأولية</span></button>
+          <button type="button" class="sea-tile" onclick="goTab('honor')"><span class="sea-tile-icon">🏆</span><span>الإنجازات ولوحة الشرف</span></button>
+        </div>
       </div>
       <div class="page" id="annList"></div>
     </div>
@@ -909,7 +989,7 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
         </div>
         <div class="card">
           <div class="card-head">🏆 ترتيب الأعضاء</div>
-          <p style="font-size:0.72rem;color:var(--muted);margin-bottom:14px">النقاط = (التقييم×10) + (الشارات×5) + (الكورسات×8) + (الحضور×3) − (الغياب×2) + (الدرجات)</p>
+          <p id="seasonFormulaNote" style="font-size:0.72rem;color:var(--muted);margin-bottom:14px">نقاط الموسم = حضور×3 − غياب×5 + قميص كشفي×3 + منديل كشفي×2 · الأوسمة والدورات وسام دائم منفصل</p>
           <div id="rankList"><div class="empty"><span>🏆</span>لا يوجد أعضاء بعد</div></div>
         </div>
       </div>
@@ -966,7 +1046,7 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
               <div style="font-size:0.68rem;color:var(--muted)">🏆 النقاط</div>
             </div>
           </div>
-          <div id="myaccRankRow" style="text-align:center;font-size:0.78rem;color:var(--muted);margin-bottom:16px"></div>
+          <div id="myaccRankRow" style="text-align:center;font-size:0.78rem;color:var(--muted);margin-bottom:16px"></div><div style="margin-bottom:16px"><div style="font-weight:800;color:var(--text);font-size:0.84rem;margin-bottom:8px">📅 آخر الحضور والغياب</div><div id="myaccAttLog"></div></div>
           <div style="margin-bottom:16px">
             <div style="font-weight:800;color:var(--text);font-size:0.84rem;margin-bottom:8px">💰 الاشتراكات</div>
             <div id="myaccDuesList"></div>
@@ -1022,6 +1102,7 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
               <button class="atab" onclick="goAdm('manann')">📋 إعلانات</button>
               <button class="atab" onclick="goAdm('leaders')">👨‍✈️ قادة</button>
               <button class="atab" onclick="goAdm('track')">👥 أعضاء</button>
+              <button class="atab" onclick="goAdm('att')">📷 حضور QR</button>
               <button class="atab" onclick="goAdm('patrolrate')">🏕️ الطلائع</button>
               <button class="atab" onclick="goAdm('dues')">💰 الاشتراكات</button>
               <button class="atab" onclick="goAdm('treasury')">💵 الصندوق</button>
@@ -1142,6 +1223,69 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
                 <div id="broadcastResult" style="margin-top:8px;font-size:0.72rem;color:var(--muted)"></div>
               </div>
               <div class="mlist" id="mList"></div>
+            </div>
+
+
+            <!-- ATTENDANCE QR -->
+            <div id="adm-att" class="asec">
+              <div class="card">
+                <div style="font-size:0.88rem;font-weight:700;color:var(--navy);margin-bottom:6px">📷 حضور الأعضاء بالQR</div>
+                <div style="font-size:0.72rem;color:var(--muted);line-height:1.8;margin-bottom:10px">القائد يفتح جلسة لكل نشاط وبعدها يمسح كارت كل عضو من موبايله. الكود على الكارت سري وخاص بالعضو بس ومفيهوش بيانات شخصية. المسح المكرر في نفس الجلسة بيترفض، واللي ما اتسجلش بيتعلم غائب أو بعذر عند قفل الجلسة.</div>
+                <div class="ff"><label>عنوان النشاط / المناسبة *</label><input type="text" id="attTitle" placeholder="مثال: تدريب اليوم، حفل، رحلة، اجتماع الجمعة..."/></div>
+                <div class="ff"><label>تاريخ النشاط</label><input type="date" id="attDate"/></div>
+                <details id="attEventLinkBox" style="margin-bottom:10px;border:1px dashed var(--border2);border-radius:12px;padding:8px 10px">
+                  <summary style="cursor:pointer;font-size:0.78rem;font-weight:700;color:var(--navy)">🔗 ربط اختياري بفاعلية من التقويم</summary>
+                  <div class="ff" style="margin-top:8px"><label>اختياري — لو النشاط ده مسجل في التقويم اختاره وهيتعبّى العنوان والتاريخ فوق وتقدر تعدّلهم</label><select id="attEventSel" onchange="attEventPicked()"><option value="">من غير ربط بفاعلية — نشاط يدوي</option></select></div>
+                </details>
+                <div style="font-size:0.72rem;color:var(--muted);line-height:1.8;margin-bottom:10px">كل جلسة حضور باسم النشاط بتاعها وتاريخها، الفعاليات والمناسبات متغيرة ومش قائمة ثابتة تختار منها.</div>
+                <button class="sbtn" onclick="openAttSession()">✅ فتح جلسة حضور</button>
+                <div id="attSessionInfo" style="font-size:0.74rem;color:var(--muted);margin-top:8px;line-height:1.8">لسه مفيش جلسة مفتوحة.</div>
+              </div>
+              <div class="card">
+                <div style="font-size:0.88rem;font-weight:700;color:var(--navy);margin-bottom:10px">مسح كروت الأعضاء</div>
+                <video id="attVideo" autoplay playsinline muted style="width:100%;max-height:320px;object-fit:cover;background:#000;border-radius:12px;display:block"></video>
+                <div id="attScanStatus" style="font-size:0.74rem;color:var(--muted);margin-top:8px;line-height:1.8">افتح جلسة الأول، وبعدها دوس بدء المسح ووجّه الكاميرا على QR الكارت.</div>
+                <div style="display:flex;gap:8px;margin-top:10px">
+                  <button class="sbtn" style="flex:1" onclick="startAttScanning()">📷 بدء المسح بالكاميرا</button>
+                  <button class="sbtn" style="flex:1;background:var(--muted)" onclick="stopAttScanning(true)">⏹ إيقاف الكاميرا</button>
+                </div>
+                <div class="ff" style="margin-top:12px"><label>أو اكتب كود العضو يدويًا لو الكاميرا مش متاحة</label>
+                  <div style="display:flex;gap:8px"><input type="text" id="attManualCode" placeholder="SLA-..." dir="ltr" style="flex:1;padding:10px;border:1px solid var(--border2);border-radius:8px;background:var(--bg);color:var(--text);font-family:Cairo,sans-serif"/><button class="add-btn" onclick="attManualSubmit()">تسجيل</button></div>
+                </div>
+                <div id="attPendingPanel" style="display:none;margin-top:12px;border:2px solid var(--gold);border-radius:12px;padding:12px">
+                  <div id="attPendingBody"></div>
+                  <div style="display:flex;gap:8px;margin-top:10px">
+                    <button type="button" id="attShirtBtn" class="att-toggle" onclick="attToggleUniform('shirt')">👕 القميص الكشفي</button>
+                    <button type="button" id="attScarfBtn" class="att-toggle" onclick="attToggleUniform('scarf')">🧣 المنديل الكشفي</button>
+                  </div>
+                  <div id="attPendingBonus" style="font-size:0.72rem;color:var(--muted);margin-top:6px;line-height:1.7"></div>
+                  <div style="display:flex;gap:8px;margin-top:10px">
+                    <button class="sbtn" style="flex:1" onclick="attConfirmPresent()">✅ تأكيد الحضور</button>
+                    <button class="sbtn" style="flex:1;background:var(--muted)" onclick="attCancelPending()">إلغاء</button>
+                  </div>
+                  <div style="font-size:0.68rem;color:var(--muted);margin-top:8px;line-height:1.7">بص على صورة العضو وملامحه قبل التأكيد، عشان صورة كارت متصورة ما تتسجلش بدل صاحبه.</div>
+                </div>
+              </div>
+              <div class="card">
+                <div style="font-size:0.88rem;font-weight:700;color:var(--navy);margin-bottom:8px">سجل الجلسة</div>
+                <div id="attCounts" style="font-size:0.8rem;font-weight:700;margin-bottom:8px">—</div>
+                <div id="attRecordsList"></div>
+                <div style="font-size:0.78rem;font-weight:700;margin:12px 0 6px">اللي لسه ما اتسجلوش:</div>
+                <div id="attUnscannedList"><div style="font-size:0.72rem;color:var(--muted)">افتح جلسة حضور الأول.</div></div>
+                <div style="display:flex;gap:8px;margin-top:12px">
+                  <button class="sbtn" style="flex:1;background:var(--danger)" onclick="attMarkAllUnscanned('absent')">الكل غائب</button>
+                  <button class="sbtn" style="flex:1;background:var(--muted)" onclick="attMarkAllUnscanned('excused')">الكل بعذر</button>
+                </div>
+                <button class="sbtn" style="margin-top:8px;background:var(--navy)" onclick="attFinishSession()">🔒 قفل الجلسة نهائيًا</button>
+              </div>
+              <div class="card">
+                <div style="font-size:0.88rem;font-weight:700;color:var(--navy);margin-bottom:6px">أكواد QR وكروت العضوية</div>
+                <div style="font-size:0.72rem;color:var(--muted);line-height:1.8;margin-bottom:10px">كل عضو ليه كود سري خاص بيه على الكارت، من غير أي بيانات شخصية في الكود. ما تشاركش صورة كارت حد مع أي حد، لأن اللي معاه صورة الكارت يقدر يتصرف كأنه العضو عند المسح. والأكواد بتتخزن في ملف العضو، فتأمين قراءة وكتابة Firestore شرط قبل الاستخدام الفعلي على بيانات حقيقية.</div>
+                <button class="sbtn" onclick="ensureQrCodesForAll()">🔑 توليد الأكواد الناقصة لكل الأعضاء</button>
+                <div class="ff" style="margin-top:12px"><label>كارت عضو معين أو كل الأعضاء</label><select id="attCardMemberSel"><option value="">كل الأعضاء</option></select></div>
+                <button class="sbtn" onclick="printMemberCards()">🖨️ تجهيز الكروت للمعاينة والطباعة</button><button class="sbtn" style="background:var(--muted);margin-top:8px" onclick="backfillQrAttendanceLog()">🔄 إضافة سجلات QR القديمة لملفات الأعضاء</button><div style="font-size:0.7rem;color:var(--muted);margin-top:6px;line-height:1.8">الطباعة بقت بالمعاينة الأول: الكروت بتظهر تحت وبعدين تدوس طباعة/حفظ PDF، أو تنزّل صورة كارت العضو المختار وتبعتها لأي مطبعة.</div>
+                <div id="attQrInfo" style="font-size:0.72rem;color:var(--muted);margin-top:8px;line-height:1.8"></div>
+              </div>
             </div>
 
             <!-- PATROL RATINGS ADMIN -->
@@ -1371,6 +1515,22 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
                 </div>
                 <button class="sav-prof" onclick="saveOrgInfo()">💾 حفظ بيانات الجهة المشرفة</button>
               </div>
+              <div class="card">
+                <div class="card-head">🗓️ نظام المواسم والنقاط</div>
+                <p style="font-size:.8rem;color:var(--muted)">مدة الموسم (بالشهور) وشهر الختام السنوي، ونقاط الحضور والغياب والزي. التغييرات بتتطبق على كل الأعضاء وحساب الموسم بيتلقط منه تلقائياً لأن كل موسم له سجله لوحده — الأرشفة حفظ لقطة بس ومش بتمسح حاجة.</p>
+                <div class="pgrid">
+                  <div class="pf full"><label>مدة الموسم (شهور)</label><input type="number" min="1" max="12" id="cfgSeasonMonths"/></div>
+                  <div class="pf full"><label>شهر الختام السنوي</label><select id="cfgClosingMonth"></select></div>
+                  <div class="pf full"><label>نقاط الحضور لكل مرة</label><input type="number" min="0" max="50" id="cfgAttPts"/></div>
+                  <div class="pf full"><label>خصم الغياب من غير عذر</label><input type="number" min="0" max="50" id="cfgAbsPts"/></div>
+                  <div class="pf full"><label>القميص الكشفي عند الحضور</label><input type="number" min="0" max="50" id="cfgShirtPts"/></div>
+                  <div class="pf full"><label>المنديل الكشفي عند الحضور</label><input type="number" min="0" max="50" id="cfgScarfPts"/></div>
+                </div>
+                <div id="seasonCfgInfo" style="font-size:.8rem;color:var(--muted);margin:8px 0"></div>
+                <button class="sav-prof" onclick="saveOrgInfo()">💾 حفظ نظام المواسم</button>
+                <button class="sav-prof" onclick="archiveCurrentSeason()" style="margin-top:8px">🏆 أرشفة ترتيب الموسم الحالي</button>
+                <button class="sav-prof" onclick="archiveCurrentYear()" style="margin-top:8px">🥇 أرشفة العام كله (للختام)</button>
+              </div>
               <div class="card" style="margin-bottom:14px">
                 <div class="card-head">📲 رابط تحميل التطبيق</div>
                 <p style="font-size:0.72rem;color:var(--muted);margin-bottom:10px;line-height:1.7">حط رابط ثابت لملف التطبيق (APK)، مثلاً من GitHub Releases. زرار "تحميل التطبيق" بيظهر في الصفحة الرئيسية بس لما تحط الرابط، وسيبه فاضي لو عايز تخفيه</p>
@@ -1447,10 +1607,27 @@ window.addEventListener('error', function(e){
   document.body.insertBefore(banner, document.body.firstChild);
 });
 </script>
+<style>
+.att-toggle{flex:1;min-height:48px;border-radius:12px;border:2px solid var(--border2);background:#fff;color:#1a2a3a;font-family:Cairo,sans-serif;font-size:0.8rem;font-weight:700;cursor:pointer}
+.att-toggle.on{background:var(--success);border-color:var(--success);color:#fff}
+.memcard{width:330px;max-width:92vw;border:2px solid #1a3a6b;border-radius:14px;padding:14px;margin:0 auto 14px;font-family:Cairo,sans-serif;color:#14304f;background:#fff;text-align:center;page-break-inside:avoid;break-inside:avoid}
+.memcard-photo{width:74px;height:74px;border-radius:50%;object-fit:cover;display:block;margin:0 auto;border:2px solid #bfe0f7}
+.memcard svg{width:100%;height:100%}
+#attPrintArea{background:#dbe9f7;padding:16px 8px}
+.memcard-toolbar{max-width:540px;margin:0 auto 14px;background:#fff;border:2px solid #1a3a6b;border-radius:14px;padding:12px;text-align:center}
+.memcard-toolbar .tbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.memcard-toolbar button{flex:1;min-width:140px;padding:11px 10px;border-radius:10px;border:none;font-family:Cairo,sans-serif;font-weight:800;font-size:.82rem;cursor:pointer;color:#fff;background:#104b9e}
+.memcard-toolbar button.gray{background:#7a8a9a}
+@page{size:A4;margin:10mm}
+@media print{body>*:not(#attPrintArea){display:none!important}#attPrintArea{display:grid!important;grid-template-columns:1fr 1fr;gap:12px;background:#fff;padding:0}.memcard{box-shadow:none;width:100%;max-width:none;margin:0}.memcard-toolbar{display:none!important}}
+</style>
+<div id="attPrintArea" style="display:none"></div>
+
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
 import { getFirestore, collection, doc, addDoc, updateDoc, deleteDoc, onSnapshot, query, orderBy, serverTimestamp, getDocs, setDoc, getDoc, where, deleteField } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, signOut, sendPasswordResetEmail, updatePassword } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+import { getFunctions, httpsCallable } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-functions.js";
 import { getMessaging, getToken, onMessage, isSupported } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-messaging.js";
 
 const FB_CONFIG={
@@ -1512,6 +1689,10 @@ async function signInTolerant(email,pass){
 }
 const normUser=s=>String(s||'').replace(/ى/g,'ي').replace(/\s+/g,' ').trim();
 const db=getFirestore(fb);
+let _fns=null;
+function getFns(){if(!_fns){try{_fns=getFunctions(fb);}catch(e){_fns=null;}}return _fns;}
+async function callFn(name,data){const f=getFns();if(!f)throw new Error('functions-unavailable');const c=httpsCallable(f,name);const r=await c(data||{});return r.data;}
+async function refreshMyClaims(){try{if(auth.currentUser){await callFn('refreshMyClaims',{});await auth.currentUser.getIdToken(true);}}catch(e){}}
 const AC=collection(db,'announcements');
 const MC=collection(db,'members');
 const LC=collection(db,'leaders');
@@ -1528,6 +1709,16 @@ const TRANS=collection(db,'transactions');
 const PUSHTOK=collection(db,'pushTokens');
 const PROFEDITS=collection(db,'profileEdits');
 const VISIT=collection(db,'visitors');
+const ATTSESS=collection(db,'attendanceSessions');
+const ATTREC=collection(db,'attendance');
+const PUBMEM=collection(db,'publicProfiles');
+const MQR=collection(db,'memberQrCodes');
+// ===== الوضع الآمن (قواعد مقيدة + دوال سيرفر) =====
+// خلّيها false دلوقتي. قلبها true بس بعد: نشر الدوال + تعيين بيانات الصلاحيات
+// + اختبار مسودة القواعد على مشروع تجريبي + ترقية الحسابات القديمة.
+const SECURE_MODE=false;
+let memberQrCache={}; // {memberId: qrCode} — بتتملى من مجموعة الأكواد السرية
+let publicProfilesMap={}; // {memberId: profile} — بديل قائمة الأعضاء العامة
 // ===== إشعارات Push (Firebase Cloud Messaging) =====
 // 🔴 مهم: لازم تحط هنا الـ VAPID key بتاعك من Firebase Console → ⚙️ Project Settings → Cloud Messaging → Web configuration → Generate key pair
 const VAPID_KEY='BKuVeTyDfxB1PfvCaowEsGQqI-d5uMnGGqtzMZ_8KJ7569KwCT-y-baWBmIWoqdl4BWoUIkjr7VVOZCek3ZgRNQ';
@@ -1660,13 +1851,14 @@ window.goTab=function(t){
   if(t==='honor') renderHonor();
   if(t==='rank') renderRank();
   if(t==='tasks') renderTasks();
+  if(typeof syncBottomNav==='function')syncBottomNav(t);
 };
 
 window.goAdm=function(t){
   document.querySelectorAll('.asec').forEach(s=>s.classList.remove('on'));
   document.querySelectorAll('.atab').forEach(b=>b.classList.remove('on'));
   document.getElementById('adm-'+t).classList.add('on');
-  const tabs=['ann','manann','leaders','track','patrolrate','dues','treasury','reqs','inbox','chat','album','honor','tasks','stats','settings'];
+  const tabs=['ann','manann','leaders','track','att','patrolrate','dues','treasury','reqs','inbox','chat','album','honor','tasks','stats','settings'];
   if(t==='reqs') renderAdmReqs();
   if(t==='chat') renderAdmChat();
   if(t==='patrolrate') renderPatrolRatingsAdm();
@@ -1681,6 +1873,7 @@ window.goAdm=function(t){
   if(t==='stats') renderStats();
   if(t==='album') renderEventsAdm();
   if(t==='honor') renderHonorAdm();
+  if(t==='att') renderAttSection();
 };
 
 // CLOUDINARY
@@ -1846,7 +2039,7 @@ window.closeLightbox=function(){document.getElementById('lightbox').classList.re
 let anns=[];
 onSnapshot(query(AC,orderBy('createdAt','desc')),snap=>{
   anns=snap.docs.map(d=>({id:d.id,...d.data()}));
-  renderAnns();renderSavedAnns();renderCalendar();
+  renderAnns();renderSavedAnns();renderCalendar();seaHomeExtras();
 });
 function renderAnns(){
   const el=document.getElementById('annList');
@@ -1866,6 +2059,29 @@ function renderAnns(){
       </div>
     </div>`).join('');
 }
+function seaHomeExtras(){
+  try{
+    var isArish=(typeof currentClub!=='undefined'&&currentClub==='arish');
+    var slogan=document.getElementById('seaSlogan');
+    if(slogan)slogan.textContent=isArish?'نادي العريش الرياضي ⚽':'أسد البحار لا يهاب الأخطار! 🦁';
+    var lt=document.getElementById('seaLeadersTitle');
+    if(lt)lt.innerHTML=isArish?'👥 قادة العريش الرياضي':'👥 قادة أسد البحار';
+    var box=document.getElementById('seaLatestNews');
+    if(!box)return;
+    var list=(typeof anns!=='undefined'&&anns&&anns.length)?anns.slice().sort(function(a,b){return ((b.pinned||0)-(a.pinned||0));}):[];
+    if(!list.length){box.innerHTML='<div class="sea-latest-empty">📭 لا توجد أخبار حالياً</div>';return;}
+    var a=list[0];
+    var img=a.imgUrl||'';
+    if(!img&&typeof events!=='undefined'&&events.length){
+      for(var i=0;i<events.length;i++){if(events[i].images&&events[i].images.length){img=events[i].images[0];break;}}
+    }
+    box.innerHTML='<div class="sea-latest-card" style="cursor:pointer" onclick="document.getElementById(\'annList\').scrollIntoView({behavior:\'smooth\'})">'
+      +(img?'<img class="sea-latest-img" src="'+esc(img)+'" loading="lazy"/>':'<div class="sea-latest-img sea-latest-ph">🦁🌊</div>')
+      +'<div class="sea-latest-body"><div class="sea-latest-title">'+esc(a.title||'')+'</div><div class="sea-latest-date">📅 '+fdate(a.date)+'</div><div class="sea-latest-snippet">'+esc((a.body||'').slice(0,120))+'</div></div></div>';
+  }catch(e){}
+}
+window.seaHomeExtras=seaHomeExtras;
+window.syncBottomNav=function(t){document.querySelectorAll('.sea-btab').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-btab')===t);});};
 window.xp=function(id){const b=document.getElementById('ab'+id),e=document.getElementById('ae'+id);const x=b.classList.toggle('exp');e.textContent=x?'طيّ ↑':'اقرأ المزيد ↓';};
 window.saveAnn=async function(){
   const title=document.getElementById('aTitle').value.trim();
@@ -1932,7 +2148,7 @@ window.editAnn=function(id){
 let leaders=[];
 onSnapshot(query(LC,orderBy('createdAt','asc')),snap=>{
   leaders=snap.docs.map(d=>({id:d.id,...d.data()}));
-  renderLeadersPub();renderLeadersAdm();renderChips();renderContactDirect();
+  renderLeadersPub();renderLeadersAdm();renderChips();renderContactDirect();seaHomeExtras();
   checkBirthdays();
 });
 function renderChips(){
@@ -2054,7 +2270,7 @@ window.openPatrolLeaderModal=function(i){
   document.getElementById('plName').textContent=m.name||'';
   document.getElementById('plPosition').textContent=m.position||'';
   document.getElementById('plMeta').textContent=[m.role,m.patrol?'طليعة '+m.patrol:''].filter(Boolean).join(' · ');
-  document.getElementById('plRating').textContent=(m.leaderRating||leaderBonusStarsOf(m))?('⭐'.repeat(m.leaderRating||0)+'🌟'.repeat(leaderBonusStarsOf(m))):'—';
+  document.getElementById('plRating').textContent=(leaderEffRating(m)||leaderBonusStarsOf(m))?('⭐'.repeat(leaderEffRating(m))+'🌟'.repeat(leaderBonusStarsOf(m))):'—';
   document.getElementById('plPatrolRating').textContent=m.patrol?`تقييم طليعة ${m.patrol}: ${patrolStarsDisplay(m.patrol.trim())}`:'';
   const actions=document.getElementById('plActions');
   let html='';
@@ -2224,11 +2440,35 @@ window.setClub=function(cl){
   refreshMembersViews();
 };
 applyClubUi();
-onSnapshot(MC,snap=>{
-  allMembers=snap.docs.map(d=>({id:d.id,...d.data()}));
-  members=allMembers.filter(m=>clubOf(m)===currentClub);
-  refreshMembersViews();
-});
+let _membersListenerOn=false;
+function startMembersListener(){
+  if(_membersListenerOn)return;_membersListenerOn=true;
+  onSnapshot(MC,snap=>{
+    allMembers=snap.docs.map(d=>({id:d.id,...d.data()}));
+    members=allMembers.filter(m=>clubOf(m)===currentClub);
+    syncPublicFromMembers(allMembers);
+    refreshMembersViews();
+  },err=>{console.warn('members listener',err&&err.code);_membersListenerOn=false;});
+}
+if(!SECURE_MODE)startMembersListener();
+function publicProfileOf(m){
+  if(!m||!m.id)return null;
+  return {memberId:m.id,name:m.name||'',imgUrl:m.imgUrl||'',patrol:m.patrol||'',role:m.role||'',group:m.group||'',grade:m.grade||'',club:clubOf(m),badges:(m.badges||[]).length,courses:(m.courses||[]).length,excellence:(m.excellence||[]).length,joinDate:m.joinDate||'',updatedAt:serverTimestamp()};
+}
+const _pubSig={};
+function syncPublicFromMembers(list){
+  (list||[]).forEach(m=>{
+    const p=publicProfileOf(m);if(!p)return;
+    const sig=JSON.stringify([p.name,p.imgUrl,p.patrol,p.role,p.group,p.grade,p.club,p.badges,p.courses,p.excellence,p.joinDate]);
+    if(_pubSig[m.id]===sig)return;_pubSig[m.id]=sig;
+    setDoc(doc(db,'publicProfiles',m.id),p).catch(()=>{});
+  });
+}
+onSnapshot(PUBMEM,snap=>{
+  publicProfilesMap={};
+  snap.docs.forEach(d=>{publicProfilesMap[d.id]={id:d.id,...d.data()};});
+  if(SECURE_MODE&&!_membersListenerOn){allMembers=Object.values(publicProfilesMap);members=allMembers.filter(m=>clubOf(m)===currentClub);refreshMembersViews();}
+},err=>{console.warn('publicProfiles listener',err&&err.code);});
 // ===== تقييم الطلائع (rating a whole طليعة/patrol, not frد member) =====
 let patrolRatings={}; // {patrolName: {rating, degrees, log}}
 onSnapshot(PRC,snap=>{
@@ -2241,10 +2481,12 @@ function getDistinctPatrols(){
   members.forEach(m=>{if(m.patrol&&m.patrol.trim())set.add(m.patrol.trim());});
   return [...set].sort((a,b)=>a.localeCompare('ar'));
 }
-function patrolBonusStars(name){const p=patrolRatings[pkey(name)];return p?Math.max(0,Math.floor((p.degrees||0)/10)):0;}
+function patrolBonusStars(name){const p=patrolRatings[pkey(name)];return p?starSplit(p.rating,p.degrees).bonus:0;}
+function patrolEffRating(name){const p=patrolRatings[pkey(name)];return p?starSplit(p.rating,p.degrees).base:0;}
+function patrolNet(name){const p=patrolRatings[pkey(name)];return p?starSplit(p.rating,p.degrees).net:0;}
 function patrolStarsDisplay(name){
   const p=patrolRatings[pkey(name)];if(!p)return '—';
-  const r=p.rating||0,b=patrolBonusStars(name);
+  const r=patrolEffRating(name),b=patrolBonusStars(name);
   if(!r&&!b)return '—';
   return '⭐'.repeat(r)+(b?'🌟'.repeat(b):'');
 }
@@ -2276,7 +2518,8 @@ window.addPatrolDegrees=async function(name,sign){
   const log=[...(cur.log||[]),{delta:val,reason,date:new Date().toLocaleDateString('ar-EG-u-nu-latn')}].slice(-20);
   await setDoc(doc(db,'patrolRatings',pkey(name)),{name,degrees:newTotal,log,updatedAt:serverTimestamp()},{merge:true});
   inp.value='';if(reasonInp)reasonInp.value='';
-  toast(val>0?`تمت إضافة ${val} درجة لطليعة ${name} ✅`:`تم خصم ${Math.abs(val)} درجة من طليعة ${name} ⚠️`,'ok');
+  const pb4=starTotal(cur.rating,cur.degrees),pa4=starTotal(cur.rating,newTotal);
+  toast(pa4<pb4?`تم خصم ${Math.abs(val)} درجة من طليعة ${name} وانخصمت نجمة ⚠️`:(pa4>pb4?`تمت إضافة ${val} درجة لطليعة ${name} ✅ ونجمة جديدة 🌟`:(val>0?`تمت إضافة ${val} درجة لطليعة ${name} ✅`:`تم خصم ${Math.abs(val)} درجة من طليعة ${name} ⚠️`)),'ok');
 };
 function renderPatrolRatingsAdm(){
   const el=document.getElementById('patrolRatingsList');
@@ -2302,7 +2545,7 @@ function renderPatrolRatingsAdm(){
       </div>
       `}
       <div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--border)">
-        <div style="font-size:0.72rem;color:var(--muted);margin-bottom:6px">🎯 درجات الطليعة: <b style="color:var(--blue3)">${deg}</b>${patrolBonusStars(name)?` · +${patrolBonusStars(name)} 🌟`:''}</div>
+        <div style="font-size:0.72rem;color:var(--muted);margin-bottom:6px">🎯 درجات الطليعة: <b style="color:var(--blue3)">${deg}</b>${starNetText(patrolNet(name))}</div>
         ${isPatrol?'':`
         <div style="display:flex;gap:6px">
           <input type="number" id="pdeg_${esc(name)}" min="1" placeholder="عدد الدرجات" style="flex:1;padding:8px;border-radius:8px;border:1px solid var(--border);font-family:Cairo,sans-serif;background:var(--bg);color:var(--text)"/>
@@ -2318,15 +2561,29 @@ function renderPatrolRatingsAdm(){
 }
 // ===== نظام الاشتراكات/المصروفات مع موافقة الإدارة =====
 let dues=[];
-onSnapshot(DUES,snap=>{
-  dues=snap.docs.map(d=>({id:d.id,...d.data()}));
-  renderDuesAdm();renderMyaccDues();
-});
+let _duesListenerOn=false;
+function startDuesListener(){
+  if(_duesListenerOn)return;_duesListenerOn=true;
+  onSnapshot(DUES,snap=>{
+    dues=snap.docs.map(d=>({id:d.id,...d.data()}));
+    renderDuesAdm();renderMyaccDues();
+  },err=>{console.warn('dues listener',err&&err.code);_duesListenerOn=false;});
+}
+if(!SECURE_MODE)startDuesListener();
+async function loadMyDuesScoped(mid){
+  if(!SECURE_MODE)return;
+  try{const qs=await getDocs(query(DUES,where('memberId','==',mid)));dues=qs.docs.map(d=>({id:d.id,...d.data()}));renderMyaccDues();}catch(e){console.error(e);}
+}
 let transactions=[];
-onSnapshot(TRANS,snap=>{
-  transactions=snap.docs.map(d=>({id:d.id,...d.data()}));
-  renderTreasuryAdm();
-});
+let _transListenerOn=false;
+function startTransListener(){
+  if(_transListenerOn)return;_transListenerOn=true;
+  onSnapshot(TRANS,snap=>{
+    transactions=snap.docs.map(d=>({id:d.id,...d.data()}));
+    renderTreasuryAdm();
+  },err=>{console.warn('transactions listener',err&&err.code);_transListenerOn=false;});
+}
+if(!SECURE_MODE)startTransListener();
 window.generateMonthlyDues=async function(){
   const amount=parseFloat(document.getElementById('duesDefaultAmount').value);
   const month=document.getElementById('duesGenMonth').value;
@@ -2588,7 +2845,8 @@ window.addMember=async function(){
   if(currentAdmin&&currentAdmin.role==='patrol'){toast('غير مسموح لك بإضافة أعضاء ⚠️','err');return;}
   const name=document.getElementById('mName').value.trim();
   if(!name){toast('أدخل الاسم ⚠️','err');return;}
-  await addDoc(MC,{name,gender:document.getElementById('mGender').value,sent:false,imgUrl:'',phone:'',whatsapp:'',nationalId:'',age:'',dob:'',grade:'',group:'',patrol:'',role:'',badges:[],courses:[],rating:0,notes:'',club:currentClub,createdAt:serverTimestamp()});
+  const _newMemRef=await addDoc(MC,{name,gender:document.getElementById('mGender').value,sent:false,imgUrl:'',phone:'',whatsapp:'',nationalId:'',age:'',dob:'',grade:'',group:'',patrol:'',role:'',badges:[],courses:[],rating:0,notes:'',club:currentClub,joinDate:new Date().toISOString().slice(0,10),seasons:{},createdAt:serverTimestamp()});
+  try{await setDoc(doc(db,'memberQrCodes',_newMemRef.id),{uid:_newMemRef.id,memberId:_newMemRef.id,qrCode:genQrCode(),updatedAt:serverTimestamp()});}catch(e){}
   document.getElementById('mName').value='';toast(`تم إضافة ${name} ✅`,'ok');
 };
 window.togSent=async function(id,cur){await updateDoc(doc(db,'members',id),{sent:!cur});};
@@ -2616,22 +2874,30 @@ window.addManualDegrees=async function(id,sign){
   const val=Math.abs(raw)*(sign||1);
   const reason=(reasonInp?.value||'').trim();
   const m=members.find(x=>x.id===id);if(!m)return;
-  const before=bonusStarsOf(m);
+  const before=starTotal(m.rating,m.manualDegrees);
   const newTotal=(m.manualDegrees||0)+val;
   const log=[...(m.degreesLog||[]),{delta:val,reason,date:new Date().toLocaleDateString('ar-EG-u-nu-latn')}].slice(-20);
   await updateDoc(doc(db,'members',id),{manualDegrees:newTotal,degreesLog:log});
-  const after=bonusStarsOf({manualDegrees:newTotal});
+  const after=starTotal(m.rating,newTotal);
   inp.value='';if(reasonInp)reasonInp.value='';
   if(sign>0 && after>before) toast(`تمت الإضافة ✅ ومبروك: نجمة إضافية تلقائية جديدة 🌟`,'ok');
+  else if(after<before) toast(`تم خصم ${Math.abs(val)} درجة وانخصمت منه نجمة ⚠️`,'ok');
   else toast(val>0?`تمت إضافة ${val} درجة ✅`:`تم خصم ${Math.abs(val)} درجة ⚠️`,'ok');
 };
 window.addAttendance=async function(id,present){
   const m=members.find(x=>x.id===id);if(!m)return;
+  const key=currentSeason().key;
+  const allSeasons=Object.assign({},m.seasons||{});
+  const cur=Object.assign({},allSeasons[key]||{});
+  const upd={seasons:allSeasons,seasonId:key};
+  if(!m.joinDate)upd.joinDate=memberJoinDate(m);
   if(present){
-    await updateDoc(doc(db,'members',id),{attendance:(m.attendance||0)+1});
+    cur.att=(cur.att||0)+1; allSeasons[key]=cur;
+    await updateDoc(doc(db,'members',id),Object.assign({},upd,{attendance:(m.attendance||0)+1}));
     toast('تم تسجيل حضور ✅','ok');
   }else{
-    await updateDoc(doc(db,'members',id),{absence:(m.absence||0)+1});
+    cur.abs=(cur.abs||0)+1; allSeasons[key]=cur;
+    await updateDoc(doc(db,'members',id),Object.assign({},upd,{absence:(m.absence||0)+1}));
     toast('تم تسجيل غياب','ok');
   }
 };
@@ -2645,8 +2911,550 @@ function calcPoints(m){
   const degrees=(m.manualDegrees||0); // الدرجات اليدوية بتدخل مباشرة في الترتيب (إضافة أو خصم فوري)
   return rating+badges+courses+excellence+att-abs+degrees;
 }
+// ===== نظام المواسم والنقاط (مرحلة أولى: إعدادات + حسابات + أرشفة، من غير مسح أي بيانات) =====
+let SEASON_CFG={seasonMonths:3,closingMonth:9,attPts:3,absPts:5,shirtPts:3,scarfPts:2};
+function seasonInfoFor(date,cfg){
+  cfg=cfg||SEASON_CFG;
+  const sm=Math.min(12,Math.max(1,parseInt(cfg.seasonMonths)||3));
+  const closing=Math.min(12,Math.max(1,parseInt(cfg.closingMonth)||9));
+  const startMonth=(closing%12)+1;
+  const y=date.getFullYear(), mo=date.getMonth()+1;
+  const cycleStartYear=mo>=startMonth?y:y-1;
+  const monthsSince=(y-cycleStartYear)*12+(mo-startMonth);
+  const sIdx=Math.floor(monthsSince/sm);
+  const seasonsPerYear=Math.max(1,Math.round(12/sm));
+  return {key:cycleStartYear+'-'+(cycleStartYear+1)+'-S'+(sIdx+1),cycleStartYear,startMonth,seasonIndex:sIdx,seasonsPerYear,seasonMonths:sm,closingMonth:closing};
+}
+function currentSeason(){return seasonInfoFor(new Date());}
+function memberSeason(m,key){
+  const k=key||currentSeason().key;
+  const s=(m.seasons&&m.seasons[k])||{};
+  return {att:s.att||0,abs:s.abs||0,exc:s.exc||0,shirt:s.shirt||0,scarf:s.scarf||0,full:s.full||0,manual:s.manual||0};
+}
+function seasonPointsFor(s){
+  const pts=s.att*(SEASON_CFG.attPts||3)-s.abs*(SEASON_CFG.absPts||5)+s.shirt*(SEASON_CFG.shirtPts||3)+s.scarf*(SEASON_CFG.scarfPts||2)+(s.manual||0);
+  return Math.max(0,pts);
+}
+function seasonPoints(m){return seasonPointsFor(memberSeason(m));}
+function honorPoints(m){return (m.badges||[]).length*5+(m.courses||[]).length*8+(m.excellence||[]).length*6;}
+function annualPoints(m){
+  const pre=currentSeason().cycleStartYear+'-';
+  let total=0;
+  Object.keys(m.seasons||{}).forEach(k=>{if(k.indexOf(pre)===0)total+=seasonPointsFor(memberSeason(m,k));});
+  return total;
+}
+function uniformRate(m){const s=memberSeason(m);return s.att?Math.round((s.full/s.att)*100):0;}
+function memberJoinDate(m){
+  if(m.joinDate)return m.joinDate;
+  if(m.createdAt&&m.createdAt.toDate){try{return m.createdAt.toDate().toISOString().slice(0,10);}catch(e){}}
+  return '—';
+}
+function seasonFormulasNote(){
+  return 'الموسم الحالي: '+currentSeason().key.replace(/-/g,' / ')+' · نقاط الموسم = حضور×'+SEASON_CFG.attPts+' − غياب×'+SEASON_CFG.absPts+' + قميص كشفي×'+SEASON_CFG.shirtPts+' + منديل×'+SEASON_CFG.scarfPts+' (بتتصفر كل موسم) · الأوسمة والدورات وسام دائم منفصل عن الترتيب';
+}
+async function archiveStandings(type){
+  if(!currentAdmin){toast('لازم تسجل دخول كقائد الأول ⚠️','err');return;}
+  const info=currentSeason();
+  const isAnnual=type==='annual';
+  const label=isAnnual?('العام '+info.cycleStartYear+'-'+(info.cycleStartYear+1)):('الموسم '+info.key);
+  if(!confirm('حفظ '+label+' كأرشيف؟\nدي لقطة للحفظ فقط ومش هتمسح أي بيانات.'))return;
+  const standings=members.map(m=>{const s=memberSeason(m);return {memberId:m.id,name:m.name||'',gender:m.gender||'',role:m.role||'',patrol:m.patrol||'',seasonPoints:seasonPoints(m),annualPoints:annualPoints(m),honorPoints:honorPoints(m),att:s.att,abs:s.abs,exc:s.exc,shirt:s.shirt,scarf:s.scarf,full:s.full,joinDate:memberJoinDate(m)};});
+  standings.sort((a,b)=>(isAnnual?b.annualPoints-a.annualPoints:b.seasonPoints-a.seasonPoints)||b.honorPoints-a.honorPoints);
+  await addDoc(collection(db,'seasonArchives'),{type:type,label:label,createdAt:serverTimestamp(),standings:standings});
+  toast('تم حفظ أرشيف '+label+' ✅','ok');
+}
+window.archiveCurrentSeason=function(){return archiveStandings('season');};
+window.archiveCurrentYear=function(){return archiveStandings('annual');};
+// ===== مرحلة تانية: حضور الأعضاء بالQR (جلسات + كروت عضوية)، من غير نشر ولا لمس بيانات لحد ما تتجرب وتتراجع القواعد =====
+let attSession=null;
+let attRecords={};
+let attPending=null;
+let attStream=null;
+let attDetector=null;
+let attScanTimer=null;
+let attScanning=false;
+let attUnsub=null;
+function attEl(id){return document.getElementById(id);}
+function attStatus(msg){const el=attEl('attScanStatus');if(el)el.textContent=msg;}
+function genQrCode(){
+  const chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const arr=new Uint8Array(20);
+  (window.crypto||window.msCrypto).getRandomValues(arr);
+  let code='SLA-';
+  for(let i=0;i<arr.length;i++)code+=chars[arr[i]%32];
+  return code;
+}
+function qrCodeOf(m){return String((m&&(m.qrCode||memberQrCache[m.id]))||'').trim();}
+async function loadQrCache(){try{const qs=await getDocs(MQR);qs.docs.forEach(d=>{const v=d.data();if(v&&v.qrCode)memberQrCache[d.id]=v.qrCode;});}catch(e){console.error(e);}}
+async function ensureQrCode(m){
+  let code=qrCodeOf(m);
+  if(code)return code;
+  const used=new Set(allMembers.map(x=>qrCodeOf(x).toUpperCase()));
+  Object.values(memberQrCache).forEach(c=>used.add(String(c).toUpperCase()));
+  do{code=genQrCode();}while(used.has(code));
+  await setDoc(doc(db,'memberQrCodes',m.id),{uid:m.id,memberId:m.id,qrCode:code,updatedAt:serverTimestamp()});
+  memberQrCache[m.id]=code;
+  m.qrCode=code;
+  try{await updateDoc(doc(db,'members',m.id),{qrCode:deleteField()});}catch(e){}
+  return code;
+}
+window.ensureQrCodesForAll=async function(){
+  if(!currentAdmin){toast('لازم تسجل دخول كقائد الأول ⚠️','err');return;}
+  await loadQrCache().catch(()=>{});
+  const targets=members.filter(m=>!qrCodeOf(m));
+  const info=attEl('attQrInfo');
+  if(!targets.length){toast('كل الأعضاء عندهم أكواد خلاص ✅','ok');if(info)info.textContent='كل أعضاء القسم الحالي عندهم كود QR.';return;}
+  if(!confirm('توليد أكواد QR لـ '+targets.length+' عضو؟ الكود هيتحفظ في مكان سري لوحده وهيظهر على الكارت بس.'))return;
+  let done=0;
+  for(const m of targets){try{await ensureQrCode(m);done++;}catch(e){console.error(e);}}
+  if(info)info.textContent='اتولد '+done+' كود جديد. تقدر تطبع الكروت دلوقتي من الزرار اللي تحت.';
+  toast('تم توليد '+done+' كود ✅','ok');
+};
+function attEventDateToInput(s){
+  let t=String(s||'');
+  t=t.replace(/[\u0660-\u0669]/g,function(c){return String(c.charCodeAt(0)-1632);}).replace(/[\u06F0-\u06F9]/g,function(c){return String(c.charCodeAt(0)-1776);});
+  let m=t.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);if(m)return m[1]+'-'+('0'+m[2]).slice(-2)+'-'+('0'+m[3]).slice(-2);
+  m=t.match(/^(\d{1,2})[-\/](\d{1,2})[-\/](\d{4})/);if(m)return m[3]+'-'+('0'+m[2]).slice(-2)+'-'+('0'+m[1]).slice(-2);
+  return '';
+}
+function attShortTitle(s,max){const t=String(s||'');return t.length>max?t.slice(0,max-1).trim()+'…':t;}
+window.attEventPicked=function(){
+  const sel=attEl('attEventSel');
+  const ev=(typeof events!=='undefined'?events:[]).find(e=>e.id===sel.value);
+  if(!ev)return;
+  const tEl=attEl('attTitle');
+  if(tEl&&!tEl.value.trim())tEl.value=ev.name||'';
+  const iso=attEventDateToInput(ev.date);
+  if(iso)attEl('attDate').value=iso;
+  attStatus('اتربطت الجلسة بفاعلية التقويم: '+(ev.name||'')+' — العنوان والتاريخ فوق قابلين للتعديل.');
+};
+function renderAttSection(){
+  const dEl=attEl('attDate');
+  if(dEl&&!dEl.value)dEl.value=new Date().toISOString().slice(0,10);
+  const sel=attEl('attEventSel');
+  if(sel){
+    const cur=sel.value;
+    let html='<option value="">من غير ربط بفاعلية — نشاط يدوي</option>';
+    const evList=(typeof events!=='undefined'?events:[]).slice().sort(function(a,b){return (attEventDateToInput(b.date).replace(/-/g,'')||0)-(attEventDateToInput(a.date).replace(/-/g,'')||0);});
+    evList.forEach(e=>{const iso=attEventDateToInput(e.date);const disp=iso?(iso.slice(8,10)+'/'+iso.slice(5,7)+'/'+iso.slice(0,4)):(e.date||'');html+='<option value="'+esc(e.id)+'">'+esc(attShortTitle(e.name||'نشاط',55))+(disp?' — '+esc(disp):'')+'</option>';});
+    sel.innerHTML=html;
+    sel.value=cur;
+  }
+  const csel=attEl('attCardMemberSel');
+  if(csel){
+    const cur2=csel.value;
+    let html2='<option value="">كل الأعضاء</option>';
+    members.forEach(m=>{html2+='<option value="'+esc(m.id)+'">'+esc(m.name||'')+'</option>';});
+    csel.innerHTML=html2;
+    csel.value=cur2;
+  }
+  attRenderSessionInfo();
+  renderAttRecords();
+  renderAttUnscanned();
+}
+function attRenderSessionInfo(){
+  const el=attEl('attSessionInfo');
+  if(!el)return;
+  if(!attSession){el.textContent='لسه مفيش جلسة مفتوحة — اكتب عنوان النشاط وتاريخه ودوس فتح جلسة حضور.';return;}
+  el.textContent='الجلسة: '+attSession.title+' · '+attSession.date+' · الحالة: '+(attSession.status==='open'?'مفتوحة وجاهزة للمسح':'مقفولة')+' · موسم '+currentSeason().key.replace(/-/g,' / ');
+}
+window.openAttSession=async function(){
+  if(!currentAdmin){toast('لازم تسجل دخول كقائد الأول ⚠️','err');return;}
+  const sel=attEl('attEventSel');
+  const ev=(typeof events!=='undefined'?events:[]).find(e=>e.id===(sel&&sel.value));
+  const manualTitle=attEl('attTitle').value.trim();
+  let title=manualTitle||(ev&&ev.name)||'';
+  const date=attEl('attDate').value||new Date().toISOString().slice(0,10);
+  if(!title){toast('اكتب عنوان النشاط / المناسبة الأول — كل جلسة لنشاط متغير بتاريخه 📝','err');const _t=attEl('attTitle');if(_t)_t.focus();return;}
+  const linkedId=ev?((!manualTitle||manualTitle===ev.name)?((sel&&sel.value)||null):null):null;
+  if(attScanning)stopAttScanning(false);
+  try{
+    const ref=await addDoc(ATTSESS,{title:title,date:date,eventId:linkedId,club:currentClub,status:'open',createdBy:currentAdmin.name||'',createdAt:serverTimestamp()});
+    attSession={id:ref.id,title:title,date:date,eventId:linkedId,status:'open'};
+    attEl('attTitle').value='';if(sel)sel.value='';attEl('attDate').value=new Date().toISOString().slice(0,10);
+    attPending=null;
+    attRecords={};
+    renderAttPending();
+    attSubscribeRecords();
+    attRenderSessionInfo();
+    renderAttRecords();
+    renderAttUnscanned();
+    attStatus('الجلسة مفتوحة: '+title+' — دوس بدء المسح بالكاميرا أو اكتب كود كل عضو يدويًا.');
+    toast('اتفتحت جلسة حضور: '+title+' ✅','ok');
+  }catch(e){
+    console.error(e);
+    toast('تعذر فتح الجلسة — راجع الاتصال وقواعد Firestore لمجموعات الحضور الجديدة ⚠️','err');
+  }
+};
+function attSubscribeRecords(){
+  if(attUnsub){attUnsub();attUnsub=null;}
+  if(!attSession)return;
+  attUnsub=onSnapshot(query(ATTREC,where('sessionId','==',attSession.id)),snap=>{
+    attRecords={};
+    snap.docs.forEach(d=>{const r=d.data();if(r&&r.memberId)attRecords[r.memberId]=r;});
+    renderAttRecords();
+    renderAttUnscanned();
+    attRenderSessionInfo();
+  },err=>{console.error(err);});
+}
+
+function attSeasonUpdate(m,changes){
+  const key=currentSeason().key;
+  const all=Object.assign({},m.seasons||{});
+  const cur=Object.assign({},all[key]||{});
+  Object.keys(changes).forEach(k=>{cur[k]=(cur[k]||0)+changes[k];});
+  if(changes.att&&changes.shirt&&changes.scarf)cur.full=(cur.full||0)+1;
+  all[key]=cur;
+  const upd={seasons:all,seasonId:key};
+  if(!m.joinDate)upd.joinDate=memberJoinDate(m);
+  return upd;
+}
+function attLogDateKey(s){const t=String(s||'');let m=t.match(/^(\d{1,2})[-\/](\d{1,2})[-\/](\d{4})/);if(m)return (+m[3])*10000+(+m[2])*100+(+m[1]);m=t.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);if(m)return (+m[1])*10000+(+m[2])*100+(+m[3]);return 0;}
+function attLogEntryFromRec(rec){const _pd=String((rec&&rec.date)||'').match(/^(\d{4})-(\d{2})-(\d{2})/);const _ld=_pd?(_pd[3]+'/'+_pd[2]+'/'+_pd[1]):String((rec&&rec.date)||'');return {date:_ld,type:(rec&&rec.title)||'نشاط',present:!!(rec&&rec.type==='present'),excused:!!(rec&&rec.type==='excused'),shirt:!!(rec&&rec.shirt),scarf:!!(rec&&rec.scarf),via:'qr',sessionId:(rec&&rec.sessionId)||''};}
+async function attWriteRecord(member,type,shirt,scarf){
+  const recRef=doc(db,'attendance',attSession.id+'_'+member.id);
+  const snap=await getDoc(recRef);
+  if(snap.exists())return 'exists';
+  await setDoc(recRef,{sessionId:attSession.id,memberId:member.id,memberName:member.name||'',patrol:member.patrol||'',title:attSession.title,date:attSession.date,type:type,shirt:!!shirt,scarf:!!scarf,seasonId:currentSeason().key,club:currentClub,by:(currentAdmin&&currentAdmin.name)||'',at:serverTimestamp()});
+  const fresh=allMembers.find(x=>x.id===member.id)||member;
+  let upd={};
+  if(type==='present'){
+    upd=attSeasonUpdate(fresh,{att:1,shirt:shirt?1:0,scarf:scarf?1:0});
+    upd.attendance=(fresh.attendance||0)+1;
+  }else if(type==='absent'){
+    upd=attSeasonUpdate(fresh,{abs:1});
+    upd.absence=(fresh.absence||0)+1;
+  }else{
+    upd=attSeasonUpdate(fresh,{exc:1});
+  }
+  try{
+    const _log=(fresh.attendanceLog||[]).slice();
+    if(!_log.some(function(e){return e&&e.sessionId===attSession.id;})){
+      _log.push(attLogEntryFromRec({date:attSession.date,title:attSession.title,type:type,shirt:shirt,scarf:scarf,sessionId:attSession.id}));
+      upd.attendanceLog=_log;
+    }
+  }catch(e){console.error(e);}
+  await updateDoc(doc(db,'members',member.id),upd);
+  return 'ok';
+}
+window.backfillQrAttendanceLog=async function(){
+  if(!currentAdmin){toast('لازم تسجل دخول كقائد الأول ⚠️','err');return;}
+  if(!confirm('إضافة سجلات جلسات QR القديمة لسجل حضور كل عضو؟ العملية بتضيف السطور الناقصة بس، ومش هتغير العدادات ولا النقاط.'))return;
+  try{
+    const snap=await getDocs(ATTREC);
+    const byMember={};
+    snap.docs.forEach(function(d){const r=d.data();if(r&&r.memberId)byMember[r.memberId]=(byMember[r.memberId]||[]).concat([r]);});
+    let membersChanged=0,added=0;
+    for(const mid of Object.keys(byMember)){
+      const m=allMembers.find(function(x){return x.id===mid;});
+      if(!m)continue;
+      const log=(m.attendanceLog||[]).slice();
+      const have={};log.forEach(function(e){if(e&&e.sessionId)have[e.sessionId]=1;});
+      const recs=byMember[mid].slice().sort(function(a,b){return String(a.date||'').localeCompare(String(b.date||''));});
+      let dirty=false;
+      recs.forEach(function(r){if(r.sessionId&&!have[r.sessionId]){log.push(attLogEntryFromRec(r));have[r.sessionId]=1;dirty=true;added++;}});
+      if(dirty){log.sort(function(a,b){return attLogDateKey(a.date)-attLogDateKey(b.date);});await updateDoc(doc(db,'members',mid),{attendanceLog:log});membersChanged++;}
+    }
+    toast('اتضافت '+added+' سجل في ملفات '+membersChanged+' عضو ✅','ok');
+  }catch(e){console.error(e);toast('تعذر إضافة السجلات القديمة — راجع الاتصال ⚠️','err');}
+};
+window.startAttScanning=async function(){
+  if(!attSession||attSession.status!=='open'){toast('افتح جلسة حضور الأول 📷','err');return;}
+  if(attPending){toast('أكّد أو ألغِ العضو اللي ظهر قدامك الأول ⚠️','err');return;}
+  if(attScanning)return;
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
+    attStatus('الموبايل/المتصفح ده مش بيدعم تشغيل الكاميرا من الصفحة دي — اكتب كود العضو يدويًا تحت.');
+    return;
+  }
+  try{
+    if(!attDetector&&window.BarcodeDetector){
+      try{attDetector=new BarcodeDetector({formats:['qr_code']});}catch(e){attDetector=null;}
+    }
+    attStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'}},audio:false});
+    const v=attEl('attVideo');
+    v.srcObject=attStream;
+    try{await v.play();}catch(e){}
+    attScanning=true;
+    attStatus(attDetector?'الكاميرا شغالة — وجّهها على QR كارت العضو.':'الكاميرا شغالة، بس المتصفح ده مش بيدعم قراءة QR تلقائيًا — اكتب الكود يدويًا تحت بعد ما تشوف العضو.');
+    if(attDetector&&!attScanTimer){
+      attScanTimer=setInterval(async function(){
+        if(!attScanning||attPending)return;
+        const vv=attEl('attVideo');
+        if(!vv||vv.readyState<2)return;
+        try{const codes=await attDetector.detect(vv);if(codes&&codes.length)handleAttCode(codes[0].rawValue);}catch(e){}
+      },350);
+    }
+  }catch(e){
+    console.error(e);
+    attStatus('تعذر تشغيل الكاميرا (ممكن إذن الكاميرا مرفوض) — اكتب كود العضو يدويًا تحت.');
+  }
+};
+window.stopAttScanning=function(showMsg){
+  attScanning=false;
+  if(attScanTimer){clearInterval(attScanTimer);attScanTimer=null;}
+  if(attStream){attStream.getTracks().forEach(t=>t.stop());attStream=null;}
+  const v=attEl('attVideo');
+  if(v){try{v.pause();}catch(e){}v.srcObject=null;}
+  if(showMsg)attStatus('الكاميرا وقفت. تقدر تكمل بكتابة الكود يدويًا أو تشغل الكاميرا تاني.');
+};
+async function handleAttCode(raw){
+  if(!attSession||attSession.status!=='open'){toast('افتح جلسة حضور الأول 📷','err');return;}
+  const code=String(raw||'').trim().toUpperCase();
+  if(!code)return;
+  let m=allMembers.find(x=>qrCodeOf(x).toUpperCase()===code);
+  if(!m){try{const qs=await getDocs(query(MQR,where('qrCode','==',code)));if(!qs.empty){const mid=qs.docs[0].data().memberId;memberQrCache[mid]=code;m=allMembers.find(x=>x.id===mid)||null;if(!m){const ms=await getDoc(doc(db,'members',mid));if(ms.exists())m={id:ms.id,...ms.data()};}}}catch(e){console.error(e);}}
+  if(!m){
+    attStatus('الكود ده مش معروف: '+code.slice(0,28)+' — اتأكد إنه كارت عضو من المجموعة وإن الكود اتولد له الأول.');
+    if(navigator.vibrate)navigator.vibrate(200);
+    return;
+  }
+  if(attPending&&attPending.member.id===m.id)return;
+  if(attRecords[m.id]){
+    attStatus('تم تسجيل '+m.name+' قبل كده في الجلسة دي — المسح المكرر مرفوض.');
+    if(navigator.vibrate)navigator.vibrate([60,60,60]);
+    return;
+  }
+  try{
+    const snap=await getDoc(doc(db,'attendance',attSession.id+'_'+m.id));
+    if(snap.exists()){
+      attStatus('تم تسجيل '+m.name+' قبل كده في الجلسة دي — المسح المكرر مرفوض.');
+      return;
+    }
+  }catch(e){}
+  attPending={member:m,shirt:false,scarf:false};
+  renderAttPending();
+  attStatus('اتعرف على العضو: '+m.name+' — علّم الزي لو لابسه وبعدها أكّد الحضور.');
+  if(navigator.vibrate)navigator.vibrate(80);
+}
+window.attManualSubmit=function(){
+  const inp=attEl('attManualCode');
+  const v=inp.value;
+  inp.value='';
+  handleAttCode(v);
+};
+function renderAttPending(){
+  const panel=attEl('attPendingPanel');
+  if(!panel)return;
+  if(!attPending){panel.style.display='none';return;}
+  const m=attPending.member;
+  const meta=[m.patrol,m.role,m.group].filter(Boolean).map(esc).join(' · ');
+  const photo=m.imgUrl
+    ?'<img src="'+esc(m.imgUrl)+'" style="width:64px;height:64px;border-radius:50%;object-fit:cover"/>'
+    :'<div style="width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900">'+esc((m.name||'ع').charAt(0))+'</div>';
+  attEl('attPendingBody').innerHTML='<div style="display:flex;gap:10px;align-items:center">'+photo+'<div><div style="font-weight:900;font-size:1rem">'+esc(m.name||'')+'</div><div style="font-size:0.74rem;color:var(--muted)">'+meta+'</div><div style="font-size:0.74rem;color:var(--muted)">عضو منذ '+esc(memberJoinDate(m))+' · نقاط الموسم الحالية: '+seasonPoints(m)+'</div></div></div>';
+  const sb=attEl('attShirtBtn'),cb=attEl('attScarfBtn');
+  sb.className='att-toggle'+(attPending.shirt?' on':'');
+  sb.textContent=(attPending.shirt?'✓ ':'')+'👕 القميص الكشفي +'+(SEASON_CFG.shirtPts||0);
+  cb.className='att-toggle'+(attPending.scarf?' on':'');
+  cb.textContent=(attPending.scarf?'✓ ':'')+'🧣 المنديل الكشفي +'+(SEASON_CFG.scarfPts||0);
+  const total=(SEASON_CFG.attPts||0)+(attPending.shirt?(SEASON_CFG.shirtPts||0):0)+(attPending.scarf?(SEASON_CFG.scarfPts||0):0);
+  attEl('attPendingBonus').textContent='هيتضاف للموسم: +'+total+' نقطة (حضور '+(attPending.shirt||attPending.scarf?'ومكافأة زي حسب اختيارك':'من غير مكافأة زي')+').';
+  panel.style.display='block';
+}
+window.attToggleUniform=function(kind){
+  if(!attPending)return;
+  if(kind==='shirt')attPending.shirt=!attPending.shirt;
+  else attPending.scarf=!attPending.scarf;
+  renderAttPending();
+};
+window.attCancelPending=function(){
+  attPending=null;
+  renderAttPending();
+  attStatus('اتلغى تسجيل العضو ده. لو الكاميرا كانت شغالة هتكمل مسح تلقائيًا.');
+};
+window.attConfirmPresent=async function(){
+  if(!attPending||!attSession)return;
+  const m=attPending.member;
+  const shirt=attPending.shirt,scarf=attPending.scarf;
+  try{
+    const res=await attWriteRecord(m,'present',shirt,scarf);
+    attPending=null;
+    renderAttPending();
+    if(res==='exists'){
+      attStatus('تم تسجيل '+m.name+' قبل كده في الجلسة دي — ما اتحسبش مرتين.');
+      return;
+    }
+    const uniTxt=(shirt&&scarf)?' بالزي الكامل 👕🧣':(shirt?' بالقميص الكشفي 👕':(scarf?' بالمنديل الكشفي 🧣':' من غير مكافأة زي'));
+    attStatus('اتسجل حضور '+m.name+uniTxt+' ✅');
+    toast('تم تسجيل حضور '+m.name+' ✅','ok');
+    if(navigator.vibrate)navigator.vibrate([50,40,50]);
+  }catch(e){
+    console.error(e);
+    toast('تعذر تسجيل الحضور — راجع الاتصال وقواعد Firestore مجموعات الحضور ⚠️','err');
+  }
+};
+function renderAttRecords(){
+  const listEl=attEl('attRecordsList'),cntEl=attEl('attCounts');
+  if(!listEl)return;
+  const recs=Object.keys(attRecords).map(k=>attRecords[k]);
+  let present=0,absent=0,excused=0;
+  recs.forEach(r=>{if(r.type==='present')present++;else if(r.type==='absent')absent++;else if(r.type==='excused')excused++;});
+  const missing=members.filter(m=>!attRecords[m.id]).length;
+  if(cntEl)cntEl.textContent=attSession?('حاضر: '+present+' · غائب: '+absent+' · بعذر: '+excused+' · لسه ما تسجلوش: '+missing+' من '+members.length):'—';
+  if(!recs.length){listEl.innerHTML='<div style="font-size:0.74rem;color:var(--muted)">لسه مفيش تسجيل في الجلسة دي.</div>';return;}
+  listEl.innerHTML=recs.map(r=>{
+    let label='حاضر';
+    if(r.type==='present')label='حاضر'+((r.shirt&&r.scarf)?' 👕🧣 زي كامل':(r.shirt?' 👕 قميص':(r.scarf?' 🧣 منديل':'')));
+    else if(r.type==='absent')label='غائب';
+    else label='بعذر مقبول';
+    return '<div style="display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--border)"><span style="flex:1;font-size:0.8rem">'+esc(r.memberName||'')+'</span><span style="font-size:0.74rem;font-weight:700;color:'+(r.type==='present'?'var(--success)':(r.type==='absent'?'var(--danger)':'var(--muted)'))+'">'+label+'</span></div>';
+  }).join('');
+}
+function renderAttUnscanned(){
+  const el=attEl('attUnscannedList');
+  if(!el)return;
+  if(!attSession){el.innerHTML='<div style="font-size:0.72rem;color:var(--muted)">افتح جلسة حضور الأول.</div>';return;}
+  if(attSession.status!=='open'){el.innerHTML='<div style="font-size:0.74rem;color:var(--muted)">الجلسة مقفولة. افتح جلسة جديدة للنشاط الجاي.</div>';return;}
+  const missing=members.filter(m=>!attRecords[m.id]);
+  if(!missing.length){el.innerHTML='<div style="font-size:0.78rem;font-weight:700;color:var(--success)">الكل اتسجل في الجلسة دي ✅</div>';return;}
+  el.innerHTML=missing.map(m=>'<div style="display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed var(--border)"><span style="flex:1;font-size:0.8rem">'+esc(m.name||'')+'</span><button class="add-btn" onclick="attMarkMember(\''+m.id+'\',\'absent\')">غائب</button><button class="add-btn" style="background:var(--muted)" onclick="attMarkMember(\''+m.id+'\',\'excused\')">بعذر</button></div>').join('');
+}
+window.attMarkMember=async function(id,type){
+  if(!attSession||attSession.status!=='open'){toast('الجلسة مش مفتوحة ⚠️','err');return;}
+  if(attRecords[id])return;
+  const m=allMembers.find(x=>x.id===id);
+  if(!m)return;
+  try{
+    const res=await attWriteRecord(m,type,false,false);
+    if(attPending&&attPending.member.id===id){attPending=null;renderAttPending();}
+    if(res==='ok')toast(type==='absent'?('اتسجل غياب '+m.name):('اتسجل بعذر '+m.name),'ok');
+  }catch(e){
+    console.error(e);
+    toast('تعذر التسجيل — راجع الاتصال وقواعد Firestore ⚠️','err');
+  }
+};
+window.attMarkAllUnscanned=async function(type){
+  if(!attSession||attSession.status!=='open'){toast('افتح جلسة حضور الأول 📷','err');return;}
+  const missing=members.filter(m=>!attRecords[m.id]).map(m=>m.id);
+  if(!missing.length){toast('الكل متسجل خلاص ✅','ok');return;}
+  if(!confirm('تعليم '+missing.length+' عضو '+(type==='absent'?'غائب':'بعذر مقبول')+'؟ العملية دي هتتنفذ على طول لكل اللي لسه ما اتسجلوش.'))return;
+  for(const id of missing){
+    const m=allMembers.find(x=>x.id===id);
+    if(!m)continue;
+    try{await attWriteRecord(m,type,false,false);}catch(e){console.error(e);}
+  }
+  toast('تم التعليم ✅','ok');
+};
+window.attFinishSession=async function(){
+  if(!attSession)return;
+  const missing=members.filter(m=>!attRecords[m.id]).length;
+  if(missing&&!confirm('لسه فيه '+missing+' عضو ما اتسجلوش. قفل الجلسة دلوقتي هيخليهم من غير علامة غياب أو عذر في النظام. متأكد من القفل؟'))return;
+  stopAttScanning(false);
+  try{
+    await updateDoc(doc(db,'attendanceSessions',attSession.id),{status:'closed',closedAt:serverTimestamp()});
+    attSession.status='closed';
+    attRenderSessionInfo();
+    renderAttUnscanned();
+    attStatus('اتقفلت الجلسة ✅');
+    toast('اتقفلت الجلسة ✅','ok');
+  }catch(e){
+    console.error(e);
+    toast('تعذر قفل الجلسة — راجع الاتصال وقواعد Firestore ⚠️','err');
+  }
+};
+function qrSvgTag(code){
+  try{
+    if(window.qrcode){
+      const q=window.qrcode(0,'M');
+      q.addData(code);
+      q.make();
+      return q.createSvgTag({cellSize:3,margin:8,scalable:true});
+    }
+  }catch(e){console.error(e);}
+  return '<div dir="ltr" style="font-family:monospace;font-size:12px;word-break:break-all">'+esc(code)+'</div>';
+}
+window.printMemberCards=async function(){
+  if(!currentAdmin){toast('لازم تسجل دخول كقائد الأول ⚠️','err');return;}
+  const sel=attEl('attCardMemberSel');
+  const selVal=(sel&&sel.value)||'';
+  let list=selVal?members.filter(function(m){return m.id===selVal;}):members.slice();
+  if(!list.length){toast('مفيش أعضاء في القسم الحالي للطباعة ⚠️','err');return;}
+  const info=attEl('attQrInfo');
+  if(info)info.textContent='بيجهز الكروت وبيولد أي أكواد ناقصة...';
+  const orgEl=document.querySelector('.org-name');
+  const org=(orgEl&&orgEl.textContent&&orgEl.textContent.trim())||'مجموعة أسد البحار للكشافة البحرية';
+  const cards=[];
+  for(const m of list){
+    let code=qrCodeOf(m);
+    if(!code){try{code=await ensureQrCode(m);}catch(e){console.error(e);}}
+    const meta=[m.patrol,m.role,m.group].filter(Boolean).map(esc).join(' · ');
+    const photo=m.imgUrl?'<img class="memcard-photo" src="'+esc(m.imgUrl)+'"/>':'<div style="width:74px;height:74px;border-radius:50%;background:#1a4a8a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;margin:0 auto">'+esc((m.name||'ع').charAt(0))+'</div>';
+    cards.push('<div class="memcard"><div style="font-weight:900;color:#1a3a6b;font-size:15px">'+esc(org)+'</div><div style="font-size:11px;color:#5b7a99;margin-bottom:8px">كارت عضوية - حضور الأنشطة</div>'+photo+'<div style="font-weight:900;font-size:17px;margin-top:6px">'+esc(m.name||'')+'</div><div style="font-size:12px;color:#456">'+meta+'</div><div style="font-size:11px;color:#456">عضو منذ '+esc(memberJoinDate(m))+'</div><div style="margin:8px auto;width:150px;height:150px">'+(code?qrSvgTag(code):'<div style="font-size:12px;color:#c0392b">الكود لسه ما اتولدش</div>')+'</div>'+(code?'<div dir="ltr" style="font-family:monospace;font-size:10px;color:#789">'+esc(code)+'</div>':'')+'<div style="font-size:10px;color:#789;margin-top:4px">الكود خاص بالعضو - الحضور بتسجيل القائد فقط عند مسح الكارت</div></div>');
+  }
+  const area=attEl('attPrintArea');
+  if(!area){toast('تعذر تجهيز الكروت ⚠️','err');return;}
+  const toolbar='<div class="memcard-toolbar"><div style="font-weight:900;color:#1a3a6b;font-size:0.92rem">معاينة كروت QR ('+cards.length+')</div><div style="font-size:0.74rem;color:#5b7a99;margin-top:4px;line-height:1.8">راجع الكروت الأول. للطباعة دوس الزرار اللي تحت وهيتفتح حفظ PDF/طباعة، أو نزّل صورة كارت العضو المختار من القائمة وابعته لمطبعة واتساب.</div><div class="tbtns"><button type="button" onclick="printQrCardsNow()">🖨️ طباعة / حفظ PDF</button><button type="button" class="gray" onclick="downloadSelectedQrCardImage()">⬇️ تنزيل صورة كارت العضو المختار</button><button type="button" class="gray" onclick="closeQrCardsPreview()">✕ إغلاق المعاينة</button></div></div>';
+  area.innerHTML=toolbar+cards.join('');
+  area.style.display='block';
+  if(info)info.textContent='اتجهزت '+cards.length+' كارت وظهرت المعاينة تحت. دوس طباعة/حفظ PDF من المعاينة لما تكون جاهز.';
+  try{area.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}
+};
+window.printQrCardsNow=function(){window.print();};
+window.closeQrCardsPreview=function(){const area=attEl('attPrintArea');if(area){area.style.display='none';area.innerHTML='';}const info=attEl('attQrInfo');if(info)info.textContent='اتقفلت المعاينة. دوس تجهيز الكروت تاني لو عايزها.';};
+window.downloadSelectedQrCardImage=async function(){
+  const sel=attEl('attCardMemberSel');
+  const id=sel&&sel.value;
+  const m=id?members.find(function(x){return x.id===id;}):null;
+  if(!m){toast('اختر عضو واحد من القائمة الأول وبعدين نزّل كارته كصورة 🖼️','err');return;}
+  let code=qrCodeOf(m);
+  if(!code){try{code=await ensureQrCode(m);}catch(e){console.error(e);}}
+  if(!code){toast('تعذر تجهيز كود العضو ⚠️','err');return;}
+  try{
+    const cv=document.createElement('canvas');cv.width=1050;cv.height=660;
+    const x=cv.getContext('2d');
+    x.fillStyle='#ffffff';x.fillRect(0,0,1050,660);
+    x.strokeStyle='#1a3a6b';x.lineWidth=10;x.strokeRect(10,10,1030,640);
+    x.fillStyle='#104b9e';x.fillRect(10,10,1030,110);
+    x.direction='rtl';x.textAlign='center';
+    x.fillStyle='#ffffff';x.font='900 42px Cairo, sans-serif';
+    x.fillText('مجموعة أسد البحار الكشفية والإرشادية',525,70);
+    x.font='700 29px Cairo, sans-serif';x.fillStyle='#ffd166';
+    x.fillText('كارت عضوية - حضور الأنشطة',525,107);
+    let drew=false;
+    if(m.imgUrl){
+      try{
+        const im=new Image();im.crossOrigin='anonymous';
+        await new Promise(function(res,rej){const t=setTimeout(function(){rej(new Error('timeout'));},8000);im.onload=function(){clearTimeout(t);res();};im.onerror=function(){clearTimeout(t);rej(new Error('img'));};im.src=m.imgUrl;});
+        x.save();x.beginPath();x.arc(180,310,95,0,7);x.clip();x.drawImage(im,85,215,190,190);x.restore();drew=true;
+      }catch(e){drew=false;}
+    }
+    if(!drew){x.fillStyle='#1a4a8a';x.beginPath();x.arc(180,310,95,0,7);x.fill();x.fillStyle='#ffffff';x.font='900 90px Cairo, sans-serif';x.fillText((m.name||'ع').charAt(0),180,345);}
+    x.direction='rtl';x.fillStyle='#14304f';x.font='900 44px Cairo, sans-serif';
+    x.fillText(m.name||'',560,255);
+    x.font='700 31px Cairo, sans-serif';x.fillStyle='#445566';
+    x.fillText([m.patrol,m.role,m.group].filter(Boolean).join(' · '),560,305);
+    x.font='700 27px Cairo, sans-serif';x.fillStyle='#778899';
+    x.fillText('عضو منذ '+memberJoinDate(m),560,345);
+    let svgStr=qrSvgTag(code);
+    svgStr=svgStr.replace(/width="[^"]*"/,'width="390"').replace(/height="[^"]*"/,'height="260"');
+    if(svgStr.indexOf('width=')===-1)svgStr=svgStr.replace('<svg','<svg width="390" height="260"');
+    const url=URL.createObjectURL(new Blob([svgStr],{type:'image/svg+xml;charset=utf-8'}));
+    const qm=new Image();
+    await new Promise(function(res,rej){qm.onload=res;qm.onerror=rej;qm.src=url;});
+    x.drawImage(qm,330,360,390,235);
+    try{URL.revokeObjectURL(url);}catch(e){}
+    x.direction='ltr';x.fillStyle='#556677';x.font='700 24px monospace';
+    x.fillText(code,525,632);
+    const a=document.createElement('a');
+    a.download='qr-'+(m.name||'member')+'.png';
+    a.href=cv.toDataURL('image/png');
+    a.click();
+    toast('نزل كارت '+m.name+' كصورة ✅','ok');
+  }catch(e){console.error(e);toast('تعذر تنزيل الصورة — جرب الطباعة/PDF من المعاينة ⚠️','err');}
+};
+
 // عدد النجوم الإضافية اللي بتتضاف تلقائيًا كل 10 درجات يدوية - حتى لو عدّى السقف الأساسي (5)
-function bonusStarsOf(m){return Math.max(0,Math.floor((m.manualDegrees||0)/10));}
+// كل 10 درجات = نجمة: الإضافة بتزوّد 🌟، والخصم بيشيل من 🌟 الأول وبعدها من ⭐ اليدوية (ومابينزلش عن صفر)
+function starSplit(rating,degrees){
+  const net=Math.trunc((degrees||0)/10);
+  if(net>=0)return {base:rating||0,bonus:net,net};
+  return {base:Math.max(0,(rating||0)+net),bonus:0,net};
+}
+function starTotal(rating,degrees){const s=starSplit(rating,degrees);return s.base+s.bonus;}
+function starNetText(net){return net>0?` · +${net} 🌟`:(net<0?` · ${net} ⭐ (خصم)`:'');}
+function bonusStarsOf(m){return starSplit(m.rating,m.manualDegrees).bonus;}
+function effRating(m){return starSplit(m.rating,m.manualDegrees).base;}
+function leaderEffRating(m){return starSplit(m.leaderRating,m.leaderDegrees).base;}
 // عمر العضو بالسنين: من تاريخ الميلاد لو متسجل، وإلا من خانة العمر
 function memberAgeYears(m){
   const dob=parseDob(m.dob);
@@ -2669,11 +3477,11 @@ function starsCompact(r,b){
   return `<span class="stc">⭐${r}${b?` <span class="stc-b">+🌟${b}</span>`:''}</span>`;
 }
 // نفس الفكرة لكن خاص بتقييم القيادة (عريف/مساعد عريف) - منفصل عن تقييم العضو العام
-function leaderBonusStarsOf(m){return Math.max(0,Math.floor((m.leaderDegrees||0)/10));}
+function leaderBonusStarsOf(m){return starSplit(m.leaderRating,m.leaderDegrees).bonus;}
 function leaderScore(m){return (m.leaderRating||0)*10+(m.leaderDegrees||0);}
 // نص عرض التقييم الكامل: نجوم يدوية (⭐ حتى 5) + نجوم إضافية تلقائية (🌟 بدون سقف)
 function starsDisplay(m){
-  const r=m.rating||0, b=bonusStarsOf(m);
+  const r=effRating(m), b=bonusStarsOf(m);
   if(!r&&!b)return '—';
   return '⭐'.repeat(r)+(b?'🌟'.repeat(b):'');
 }
@@ -2690,7 +3498,8 @@ window.addLeaderDegrees=async function(id,sign){
   const log=[...(m.leaderDegreesLog||[]),{delta:val,reason,date:new Date().toLocaleDateString('ar-EG-u-nu-latn')}].slice(-20);
   await updateDoc(doc(db,'members',id),{leaderDegrees:newTotal,leaderDegreesLog:log});
   inp.value='';if(reasonInp)reasonInp.value='';
-  toast(val>0?`تمت إضافة ${val} درجة قيادية ✅`:`تم خصم ${Math.abs(val)} درجة قيادية ⚠️`,'ok');
+  const lb4=starTotal(m.leaderRating,m.leaderDegrees),la4=starTotal(m.leaderRating,newTotal);
+  toast(la4<lb4?`تم خصم ${Math.abs(val)} درجة قيادية وانخصمت نجمة ⚠️`:(la4>lb4?`تمت إضافة ${val} درجة قيادية ✅ ونجمة جديدة 🌟`:(val>0?`تمت إضافة ${val} درجة قيادية ✅`:`تم خصم ${Math.abs(val)} درجة قيادية ⚠️`)),'ok');
 };
 // ===== UPCOMING EVENTS =====
 let upcomingEventsData=[];
@@ -2794,7 +3603,7 @@ function renderRank(){
   if(!members.length){el.innerHTML='<div class="empty"><span>🏆</span>لا يوجد أعضاء بعد</div>';return;}
   const medals=['🥇','🥈','🥉'];
   const buildList=(list)=>{
-    const ranked=[...list].map(m=>({...m,points:calcPoints(m)})).sort((a,b)=>b.points-a.points);
+    const ranked=[...list].map(m=>({...m,points:seasonPoints(m),honor:honorPoints(m)})).sort((a,b)=>b.points-a.points||b.honor-a.honor);
     let rank=0,prev=null;
     return ranked.map(m=>{
       if(prev===null||m.points<prev)rank++; // نفس النقاط = نفس المركز (ترتيب مشترك)
@@ -2807,10 +3616,10 @@ function renderRank(){
         <div class="mav" style="width:40px;height:40px;flex-shrink:0">${m.imgUrl?`<img src="${esc(m.imgUrl)}" style="width:100%;height:100%;object-fit:cover;border-radius:50%"/>`:av}</div>
         <div style="flex:1;min-width:0">
           <div style="font-weight:700;color:var(--text);font-size:0.88rem">${esc(m.name)}</div>
-          <div style="font-size:0.68rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:2px"><span style="white-space:nowrap">${starsCompact(m.rating||0,bonusStarsOf(m))}</span><span style="white-space:nowrap">🏅${(m.badges||[]).length}</span><span style="white-space:nowrap">📚${(m.courses||[]).length}</span><span style="white-space:nowrap">✅${m.attendance||0}</span><span style="white-space:nowrap">❌${m.absence||0}</span></div>
+          <div style="font-size:0.68rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:2px"><span style="white-space:nowrap">${starsCompact(effRating(m),bonusStarsOf(m))}</span><span style="white-space:nowrap">🏅${(m.badges||[]).length}</span><span style="white-space:nowrap">📚${(m.courses||[]).length}</span><span style="white-space:nowrap">✅${m.attendance||0}</span><span style="white-space:nowrap">❌${m.absence||0}</span></div>
           ${(m.excellence||[]).length>0?`<div style="font-size:0.7rem;margin-top:4px">${(m.excellence||[]).join(' · ')}</div>`:''}
         </div>
-        <div style="font-family:Tajawal,sans-serif;font-weight:900;font-size:1.1rem;color:var(--blue3)">${m.points}</div>
+        <div style="font-family:Tajawal,sans-serif;font-weight:900;font-size:1.1rem;color:var(--blue3)">${m.points}</div><div style="font-size:.62rem;color:var(--muted)">العام ${annualPoints(m)} · الوسام ${m.honor}</div>
       </div>`;
     }).join('');
   };
@@ -2862,8 +3671,8 @@ function renderHallOfFame(){
   };
   // لو عدد الكروت فردي، آخر كارت ياخد العرض كله بدل ما يفضل لوحده
   const fixOdd=arr=>{const a=arr.filter(Boolean);if(a.length%2===1)a[a.length-1]=a[a.length-1].replace('class="hof-card"','class="hof-card hof-wide"');return a;};
-  const mStars=m=>starsCompact(m.rating||0,bonusStarsOf(m));
-  const leaderStars=m=>{const r=m.leaderRating||0,b=leaderBonusStarsOf(m);return (r||b)?starsCompact(r,b):'<span class="hof-none">بدون تقييم قيادة</span>';};
+  const mStars=m=>starsCompact(effRating(m),bonusStarsOf(m));
+  const leaderStars=m=>{const r=leaderEffRating(m),b=leaderBonusStarsOf(m);return (r||b)?starsCompact(r,b):'<span class="hof-none">بدون تقييم قيادة</span>';};
   const males=members.filter(m=>m.gender==='male');
   const females=members.filter(m=>m.gender!=='male');
   const aarifs=members.filter(m=>['عريف اول','عريف'].includes(m.position));
@@ -2874,18 +3683,18 @@ function renderHallOfFame(){
   if(bestPatrolNames.length){
     patrolCard=`<div class="hof-card hof-wide"><div class="hof-title">أفضل طليعة</div>${bestPatrolNames.map(n=>{
       const pr=patrolRatings[pkey(n)]||{};
-      const pb=patrolBonusStars(n),pst=(pr.rating||pb)?starsCompact(pr.rating||0,pb):'<span class="hof-none">درجات بدون نجوم</span>';
+      const pb=patrolBonusStars(n),pe=patrolEffRating(n),pst=(pe||pb)?starsCompact(pe,pb):'<span class="hof-none">درجات بدون نجوم</span>';
       return row(pr.imgUrl?`<img src="${esc(pr.imgUrl)}" loading="lazy"/>`:'🏕️','طليعة '+n,pst);
     }).join('')}</div>`;
   }else empties.push('أفضل طليعة');
   const topCards=fixOdd([
     card('أفضل عريف',topTiedPos(aarifs,leaderScore),leaderStars),
     card('أفضل مساعد عريف',topTiedPos(assistants,leaderScore),leaderStars),
-    card('أفضل عضو',topTiedPos(males,calcPoints),mStars),
-    card('أفضل عضوة',topTiedPos(females,calcPoints),mStars)
+    card('أفضل عضو',topTiedPos(males,seasonPoints),mStars),
+    card('أفضل عضوة',topTiedPos(females,seasonPoints),mStars)
   ]);
   // أبطال الصفات: كل صفة لوحدها، والبراعم أولاد وبنات مع بعض - الشرط: 3 نجوم و100 نقطة
-  const eligible=m=>((m.rating||0)+bonusStarsOf(m))>=3&&calcPoints(m)>=100;
+  const eligible=m=>(effRating(m)+bonusStarsOf(m))>=3&&calcPoints(m)>=100;
   const groups=[];
   [...RANKS_M].reverse().filter(r=>r!=='خريج'&&r!=='برعم').forEach(rank=>groups.push({title:`أفضل ${rankLabel(rank)}`,test:m=>m.gender==='male'&&m.role===rank}));
   [...RANKS_F].reverse().filter(r=>r!=='خريجة'&&r!=='برعم').forEach(rank=>groups.push({title:`أفضل ${rankLabel(rank)}`,test:m=>m.gender!=='male'&&m.role===rank}));
@@ -2949,6 +3758,7 @@ window.undoAttendance=async function(id){
   const log=m.attendanceLog||[];
   if(!log.length){toast('لا يوجد تسجيل للتراجع عنه ⚠️','err');return;}
   const last=log[log.length-1];
+  if(last.via==='qr'){toast('ده تسجيل QR بتاريخ الجلسة — التراجع منه مش من هنا ⚠️','err');return;}
   if(!confirm(`تراجع عن: ${last.present?'✅ حضور':'❌ غياب'} - ${last.date} - ${last.name||m.name}`))return;
   const newLog=log.slice(0,-1);
   const att=(m.attendance||0)-(last.present?1:0);
@@ -3056,8 +3866,8 @@ function renderAdmMems(){
     const leaderStars=(!isLeaderPos)?'':`
       <div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--border)">
         <span style="font-size:0.68rem;color:var(--muted);margin-left:4px">تقييم كـ${esc(m.position)} (منفصل عن تقييمه كعضو):</span>
-        <div>${isPatrol?('⭐'.repeat(lr)+(lb?'🌟'.repeat(lb):'')||'—'):[1,2,3,4,5].map(i=>`<button class="star" onclick="setLeaderRating('${m.id}',${i})">${i<=lr?'⭐':'☆'}</button>`).join('')}</div>
-        <div style="font-size:0.7rem;color:var(--muted);margin-top:6px">🎯 درجات القيادة: <b style="color:var(--blue3)">${m.leaderDegrees||0}</b>${lb?` · +${lb} 🌟`:''}</div>
+        <div>${isPatrol?('⭐'.repeat(leaderEffRating(m))+(lb?'🌟'.repeat(lb):'')||'—'):[1,2,3,4,5].map(i=>`<button class="star" onclick="setLeaderRating('${m.id}',${i})">${i<=lr?'⭐':'☆'}</button>`).join('')}</div>
+        <div style="font-size:0.7rem;color:var(--muted);margin-top:6px">🎯 درجات القيادة: <b style="color:var(--blue3)">${m.leaderDegrees||0}</b>${starNetText(starSplit(m.leaderRating,m.leaderDegrees).net)}</div>
         ${isPatrol?'':`
         <div style="display:flex;gap:6px;margin-top:6px">
           <input type="number" id="ldeg${m.id}" min="1" placeholder="عدد الدرجات" style="flex:1;padding:8px;border-radius:8px;border:1px solid var(--border);font-family:Cairo,sans-serif;background:var(--bg);color:var(--text)"/>
@@ -3135,7 +3945,7 @@ function renderAdmMems(){
         <div class="rat-sec"><div class="sec-lbl">⭐ التقييم العام</div><div class="stars">${stars}</div><div class="rat-txt">${r?RLBLS[r]:''}</div>${leaderStars}</div>
         <div class="rat-sec">
           <div class="sec-lbl">🎯 الدرجات (نظام يدوي حسب الموقف - كل 10 درجات = نجمة إضافية تلقائية 🌟 بدون سقف)</div>
-          <div style="font-weight:800;font-size:1rem;color:var(--blue3)">${m.manualDegrees||0} درجة${bonusStarsOf(m)?` · +${bonusStarsOf(m)} 🌟`:''}</div>
+          <div style="font-weight:800;font-size:1rem;color:var(--blue3)">${m.manualDegrees||0} درجة${starNetText(starSplit(m.rating,m.manualDegrees).net)}</div>
           ${isPatrol?'':`
           <div style="display:flex;gap:6px;margin-top:8px">
             <input type="number" id="deg${m.id}" min="1" placeholder="عدد الدرجات (مثال: 5)" style="flex:1;padding:8px;border-radius:8px;border:1px solid var(--border);font-family:Cairo,sans-serif;background:var(--bg);color:var(--text)"/>
@@ -3165,10 +3975,10 @@ function renderAdmMems(){
             <div style="max-height:160px;overflow-y:auto;border:1px solid var(--border);border-radius:10px">
               ${[...(m.attendanceLog||[])].reverse().map((l,i,arr)=>`
               <div style="display:flex;align-items:center;gap:6px;padding:7px 10px;border-bottom:1px solid var(--border);font-size:0.72rem">
-                <span style="min-width:20px">${l.present?'✅':'❌'}</span>
-                <span style="flex:1;color:var(--text)">${l.date}</span>
-                <span style="color:var(--muted)">${l.type||''}</span>
-                ${i===0?`<button onclick="undoAttendance('${m.id}')" style="background:rgba(192,57,43,.12);border:1px solid rgba(192,57,43,.25);border-radius:8px;padding:2px 8px;color:#c0392b;font-family:Cairo,sans-serif;font-size:0.68rem;cursor:pointer">↩ تراجع</button>`:''}
+                <span style="min-width:20px">${l.excused?'🟡':(l.present?'✅':'❌')}</span>
+                <span style="flex:1;min-width:0;color:var(--text)">${esc(l.date||'')} · ${l.excused?'بعذر':(l.present?'حضور':'غياب')}</span>
+                <span style="color:var(--muted)">${esc(l.type||'')}${l.via==='qr'?' · QR':''}${l.shirt?' 👕':''}${l.scarf?' 🧣':''}</span>
+                ${(i===0&&l.via!=='qr')?`<button onclick="undoAttendance('${m.id}')" style="background:rgba(192,57,43,.12);border:1px solid rgba(192,57,43,.25);border-radius:8px;padding:2px 8px;color:#c0392b;font-family:Cairo,sans-serif;font-size:0.68rem;cursor:pointer">↩ تراجع</button>`:''}
               </div>`).join('')}
             </div>
           </div>`:''}
@@ -3218,11 +4028,16 @@ window.sendInbox=async function(){
   toast('تم إرسال رسالتك ✅ سيتواصل معك القائد قريباً','ok');
 };
 let inboxMsgs=[];
-onSnapshot(query(IC,orderBy('createdAt','desc')),snap=>{
-  inboxMsgs=snap.docs.map(d=>({id:d.id,...d.data()}));
-  renderAdmInbox();
-  updateBellDot();
-});
+let _inboxListenerOn=false;
+function startInboxListener(){
+  if(_inboxListenerOn)return;_inboxListenerOn=true;
+  onSnapshot(query(IC,orderBy('createdAt','desc')),snap=>{
+    inboxMsgs=snap.docs.map(d=>({id:d.id,...d.data()}));
+    renderAdmInbox();
+    updateBellDot();
+  },err=>{console.warn('inbox listener',err&&err.code);_inboxListenerOn=false;});
+}
+if(!SECURE_MODE)startInboxListener();
 function renderAdmInbox(){
   const el=document.getElementById('admInboxList');if(!el)return;
   if(!inboxMsgs.length){el.innerHTML='<div class="empty"><span>📭</span>لا توجد رسائل</div>';return;}
@@ -3252,7 +4067,7 @@ window.delInbox=async function(id){await deleteDoc(doc(db,'inbox',id));};
 let events=[];
 onSnapshot(query(EVC,orderBy('createdAt','desc')),snap=>{
   events=snap.docs.map(d=>({id:d.id,...d.data()}));
-  renderAlbum();renderEventsAdm();renderCalendar();
+  renderAlbum();renderEventsAdm();renderCalendar();seaHomeExtras();
 });
 // ===== تقويم موحد شهري - يجمع كل الفعاليات والإعلانات المؤرخة =====
 let calDate=new Date();
@@ -3504,11 +4319,12 @@ window.submitReg=async function(){
   }catch(e){status.innerHTML='<span style="color:var(--err)">❌ حدث خطأ، حاول مرة أخرى</span>';}
 };
 
-window.checkRegStatus=function(){
+window.checkRegStatus=async function(){
   const nid=document.getElementById('checkNID').value.trim();
   const el=document.getElementById('checkResult');
   if(nid.length!==14){el.innerHTML='<span style="font-size:0.78rem;color:var(--err)">أدخل 14 رقم</span>';return;}
-  const req=pendingReqs.find(r=>r.nationalId===nid);
+  let req=pendingReqs.find(r=>r.nationalId===nid);
+  if(!req||SECURE_MODE){try{const _sr=await callFn('getRequestStatus',{nationalId:nid});if(_sr&&_sr.request)req=_sr.request;}catch(e){}}
   if(!req){el.innerHTML='<div style="font-size:0.8rem;color:var(--muted);padding:10px;background:rgba(0,0,0,0.2);border-radius:10px">لم يُعثر على طلب بهذا الرقم القومي</div>';return;}
   const statusMap={pending:{icon:'⏳',text:'قيد المراجعة',color:'var(--warn)'},approved:{icon:'✅',text:'تم القبول',color:'var(--ok)'},rejected:{icon:'❌',text:'مرفوض',color:'var(--err)'}};
   const s=statusMap[req.status]||statusMap.pending;
@@ -3521,14 +4337,19 @@ window.checkRegStatus=function(){
 };
 
 // Listen to requests
-onSnapshot(query(REQ,orderBy('createdAt','desc')),snap=>{
-  pendingReqs=snap.docs.map(d=>({id:d.id,...d.data()}));
-  const pendingCount=pendingReqs.filter(r=>r.status==='pending').length;
-  const badge=document.getElementById('reqsBadge');
-  if(badge) badge.style.display=pendingCount>0?'block':'none';
-  renderAdmReqs();
-  updateBellDot();
-});
+let _reqListenerOn=false;
+function startReqListener(){
+  if(_reqListenerOn)return;_reqListenerOn=true;
+  onSnapshot(query(REQ,orderBy('createdAt','desc')),snap=>{
+    pendingReqs=snap.docs.map(d=>({id:d.id,...d.data()}));
+    const pendingCount=pendingReqs.filter(r=>r.status==='pending').length;
+    const badge=document.getElementById('reqsBadge');
+    if(badge) badge.style.display=pendingCount>0?'block':'none';
+    renderAdmReqs();
+    updateBellDot();
+  },err=>{console.warn('requests listener',err&&err.code);_reqListenerOn=false;});
+}
+if(!SECURE_MODE)startReqListener();
 
 function renderAdmReqs(){
   const el=document.getElementById('admReqsList');if(!el)return;
@@ -3564,14 +4385,16 @@ function renderAdmReqs(){
 window.approveReq=async function(id){
   const req=pendingReqs.find(r=>r.id===id);if(!req)return;
   await updateDoc(doc(db,'requests',id),{status:'approved'});
-  await addDoc(MC,{
+  const _apprRef=await addDoc(MC,{
     name:req.name,gender:req.gender,nationalId:req.nationalId,
     age:req.age||'',phone:req.phone||'',whatsapp:req.whatsapp||'',
     email:req.email||'',facebook:req.facebook||'',
     grade:req.grade||'',group:'',patrol:'',role:'',position:'',club:req.club==='arish'?'arish':'asad',
     imgUrl:'',badges:[],courses:[],rating:0,sent:false,notes:req.note||'',
+    joinDate:new Date().toISOString().slice(0,10),seasons:{},
     createdAt:serverTimestamp()
   });
+  try{await setDoc(doc(db,'memberQrCodes',_apprRef.id),{uid:_apprRef.id,memberId:_apprRef.id,qrCode:genQrCode(),updatedAt:serverTimestamp()});}catch(e){}
   // Send WhatsApp welcome message
   const phone=(req.whatsapp||req.phone||'').replace(/^0/,'20');
   if(phone){
@@ -3658,7 +4481,7 @@ if(window._myRating){
 onSnapshot(EVC, snap=>{
   events=snap.docs.map(d=>({id:d.id,...d.data()}));
   const el=document.getElementById('cntEvents');
-  if(el) animateCount(el, snap.size);
+  if(el){const _d=new Date();const _tk=_d.getFullYear()*10000+(_d.getMonth()+1)*100+_d.getDate();const _key=function(s){if(!s)return 0;const t=String(s).trim().replace(/[٠-٩]/g,function(c){return '٠١٢٣٤٥٦٧٨٩'.indexOf(c);});let m=t.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);if(m)return (+m[1])*10000+(+m[2])*100+(+m[3]);m=t.match(/^(\d{1,2})[\/](\d{1,2})[\/](\d{4})/);if(m)return (+m[3])*10000+(+m[2])*100+(+m[1]);const dt=new Date(s);return isNaN(dt)?0:(dt.getFullYear()*10000+(dt.getMonth()+1)*100+dt.getDate());};const _up=snap.docs.map(d=>d.data()).filter(function(x){const k=_key(x.date);return k>0&&k>=_tk;}).length;animateCount(el,_up>0?_up:snap.size);const _lbl=document.getElementById('cntEventsLbl');if(_lbl)_lbl.textContent=_up>0?'فعالية قادمة':'فعالية بالتقويم';}
   checkUpcomingEvents();
 });
 function animateCount(el, target){
@@ -3676,16 +4499,29 @@ function animateCount(el, target){
 // ── CHAT ──
 let chatMsgs=[];
 let chatUnread=0;
-onSnapshot(query(CHAT,orderBy('createdAt','asc')),snap=>{
-  chatMsgs=snap.docs.map(d=>({id:d.id,...d.data()}));
-  renderChat();
-  // Notification dot if not on chat tab
-  if(!document.getElementById('sec-chat').classList.contains('on')){
-    chatUnread++;
-    const badge=document.getElementById('chatBadge');
-    if(badge)badge.style.display='block';
-  }
-});
+let _chatListenerOn=false;
+function startChatListener(){
+  if(_chatListenerOn)return;_chatListenerOn=true;
+  onSnapshot(query(CHAT,orderBy('createdAt','asc')),snap=>{
+    chatMsgs=snap.docs.map(d=>({id:d.id,...d.data()}));
+    renderChat();
+    if(!document.getElementById('sec-chat').classList.contains('on')){
+      chatUnread++;
+      const badge=document.getElementById('chatBadge');
+      if(badge)badge.style.display='block';
+    }
+  },err=>{console.warn('chat listener',err&&err.code);_chatListenerOn=false;});
+}
+if(!SECURE_MODE)startChatListener();
+function startSensitiveListeners(forMember){
+  try{startChatListener();}catch(e){}
+  if(forMember)return;
+  try{startMembersListener();}catch(e){}
+  try{startDuesListener();}catch(e){}
+  try{startTransListener();}catch(e){}
+  try{startInboxListener();}catch(e){}
+  try{startReqListener();}catch(e){}
+}
 function renderChat(){
   // Restore saved name/phone
   const savedName=localStorage.getItem('chatName')||'';
@@ -3713,6 +4549,7 @@ function renderChat(){
   el.scrollTop=el.scrollHeight;
 }
 window.sendChat=async function(){
+  if(SECURE_MODE&&!auth.currentUser){toast('سجل دخول الأول عشان تكتب في الشات 🔐','err');return;}
   const inp=document.getElementById('chatInput');
   const text=inp.value.trim();if(!text)return;
   const nameEl=document.getElementById('chatName');
@@ -3746,6 +4583,7 @@ const TAB_PERMS=[
   {key:'manann',label:'📋 إعلانات'},
   {key:'leaders',label:'👨‍✈️ قادة'},
   {key:'track',label:'👥 أعضاء'},
+  {key:'att',label:'📷 حضور QR'},
   {key:'patrolrate',label:'🏕️ الطلائع'},
   {key:'dues',label:'💰 الاشتراكات'},
   {key:'treasury',label:'💵 الصندوق'},
@@ -3765,6 +4603,7 @@ function defaultPermsForRole(role,legacyFinance){
   if(role==='patrol'){
     // يطابق السلوك القديم قبل نظام الصلاحيات المفصلة: أعضاء طليعته + شات + مهام، وصندوق لو كان أمين صندوق
     perms.track=true;
+    perms.att=true;
     perms.chat=true;
     perms.tasks=true;
     perms.dues=!!legacyFinance;
@@ -3841,9 +4680,13 @@ window.doLogin=async function(){
       currentAdmin={id:'super',name:SUPER_USERNAME,role:'super',patrol:null,canManageFinance:true};
       loginSuccess();return;
     }
-    const snap=await getDocs(ADMINS_COL);
-    const list=snap.docs.map(d=>({id:d.id,...d.data()}));
-    const cand=list.find(a=>normUser(a.username)===normUser(user));
+    let cand=null;
+    try{const _lr=await callFn('lookupAdminByUsername',{username:user});if(_lr&&_lr.admin)cand=Object.assign({id:_lr.admin.id},_lr.admin);}catch(e){}
+    if(!cand){
+      const snap=await getDocs(ADMINS_COL);
+      const list=snap.docs.map(d=>({id:d.id,...d.data()}));
+      cand=list.find(a=>normUser(a.username)===normUser(user));
+    }
     if(!cand){failUi(user.includes('@')?'الإيميل ده مش مسجل كأدمن كبير ⚠️ اكتب "شادي" أو الإيميل الصحيح':'اسم المستخدم أو كلمة المرور خطأ ❌');return;}
     if(cand.authEmail){
       try{await signInTolerant(cand.authEmail,pass);}
@@ -3872,6 +4715,8 @@ window.doLogin=async function(){
 
 function loginSuccess(){
   loggedIn=true;
+  startSensitiveListeners(false);
+  refreshMyClaims();
   checkBirthdays();
   startProfileEditsListener();
   document.getElementById('lockCard').style.display='none';
@@ -4238,7 +5083,9 @@ window.saveOrgInfo=async function(){
     const ok=await testImageLoads(logoUrl);
     if(!ok){toast('رابط الشعار مش صورة مباشرة - جيب رابط الصورة المباشر ⚠️','err');return;}
   }
-  await setDoc(doc(db,'meta','orgInfo'),{name,reg,logoUrl,whatsapp,facebook,updatedAt:serverTimestamp()});
+  const cfgNum=(id,def,minV,maxV)=>{const el=document.getElementById(id);let v=el?parseInt(el.value):NaN;if(isNaN(v))v=def;return Math.min(maxV,Math.max(minV,v));};
+  const seasonMonths=cfgNum('cfgSeasonMonths',3,1,12),closingMonth=cfgNum('cfgClosingMonth',9,1,12),attPts=cfgNum('cfgAttPts',3,0,50),absPts=cfgNum('cfgAbsPts',5,0,50),shirtPts=cfgNum('cfgShirtPts',3,0,50),scarfPts=cfgNum('cfgScarfPts',2,0,50);
+  await setDoc(doc(db,'meta','orgInfo'),{name,reg,logoUrl,whatsapp,facebook,seasonMonths,closingMonth,attPts,absPts,shirtPts,scarfPts,updatedAt:serverTimestamp()});
   toast('تم حفظ بيانات الجهة المشرفة ✅','ok');
 };
 function applyOrgInfo(d){
@@ -4275,6 +5122,19 @@ function applyOrgInfo(d){
     if(d.facebook){fbBtn.href=d.facebook;fbBtn.style.display='inline-flex';}
     else{fbBtn.style.display='none';}
   }
+  // إعدادات المواسم والنقاط
+  SEASON_CFG.seasonMonths=Math.min(12,Math.max(1,parseInt(d.seasonMonths)||3));
+  SEASON_CFG.closingMonth=Math.min(12,Math.max(1,parseInt(d.closingMonth)||9));
+  SEASON_CFG.attPts=parseInt(d.attPts)||0; if(!d.attPts&&d.attPts!==0)SEASON_CFG.attPts=3;
+  SEASON_CFG.absPts=parseInt(d.absPts)||0; if(!d.absPts&&d.absPts!==0)SEASON_CFG.absPts=5;
+  SEASON_CFG.shirtPts=parseInt(d.shirtPts)||0; if(!d.shirtPts&&d.shirtPts!==0)SEASON_CFG.shirtPts=3;
+  SEASON_CFG.scarfPts=parseInt(d.scarfPts)||0; if(!d.scarfPts&&d.scarfPts!==0)SEASON_CFG.scarfPts=2;
+  const closSel=document.getElementById('cfgClosingMonth');
+  if(closSel&&!closSel.options.length){const mn=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];mn.forEach((n,i)=>{const o=document.createElement('option');o.value=i+1;o.textContent=n;closSel.appendChild(o);});}
+  const cfgFields={cfgSeasonMonths:SEASON_CFG.seasonMonths,cfgClosingMonth:SEASON_CFG.closingMonth,cfgAttPts:SEASON_CFG.attPts,cfgAbsPts:SEASON_CFG.absPts,cfgShirtPts:SEASON_CFG.shirtPts,cfgScarfPts:SEASON_CFG.scarfPts};
+  Object.entries(cfgFields).forEach(([id,v])=>{const inp=document.getElementById(id);if(inp&&document.activeElement!==inp)inp.value=v;});
+  const sNote=document.getElementById('seasonFormulaNote'); if(sNote)sNote.textContent=seasonFormulasNote();
+  const sInfo=document.getElementById('seasonCfgInfo'); if(sInfo)sInfo.textContent='الموسم الحالي: '+currentSeason().key+' · العام بيبدأ الشهر اللي بعد الختام (شهر '+SEASON_CFG.closingMonth+')';
   // مزامنة حقول الإدخال في الإعدادات
   const fieldMap={orgNameInput:'name',orgRegInput:'reg',orgLogoInput:'logoUrl',orgWaInput:'whatsapp',orgFbInput:'facebook'};
   Object.entries(fieldMap).forEach(([inpId,key])=>{
@@ -4445,6 +5305,7 @@ function clearMyaccFail(){try{localStorage.removeItem(MYACC_LOCK_KEY);}catch(e){
 
 // أعضاء المرحلة الأولى (باسورد متخزن في memberAccounts): أول ما يدخلوا بنعملهم حساب Firebase بنفس الباسورد ونمسح النسخة القديمة
 async function tryLegacyMemberLogin(m,secret){
+  if(SECURE_MODE)return null; // بعد تفعيل القواعد المقيدة: الترحيل بيتم من دالة السيرفر الآمنة فقط
   const snap=await getDoc(doc(db,'memberAccounts',m.id));
   if(!snap.exists())return null;
   const acc=snap.data();
@@ -4481,10 +5342,14 @@ window.myaccLogin=async function(){
   const btn=document.getElementById('myaccLoginBtn');
   if(btn){btn.disabled=true;btn.textContent='⏳';}
   try{
-    let cands=allMembers.filter(m=>{
-      const n=toEnDigits(m.nationalId).trim();
-      return n.length>=4&&n.slice(-4)===last4&&(m.acctState==='code'||m.acctState==='active');
-    });
+    let cands=null;
+    try{const _mr=await callFn('lookupMemberCandidates',{last4:last4,phone:phoneIn||''});if(_mr&&Array.isArray(_mr.candidates))cands=_mr.candidates;}catch(e){}
+    if(!cands){
+      cands=allMembers.filter(m=>{
+        const n=toEnDigits(m.nationalId).trim();
+        return n.length>=4&&n.slice(-4)===last4&&(m.acctState==='code'||m.acctState==='active');
+      });
+    }
     // لو أكتر من عضو آخر 4 أرقامهم زي بعض، بنطلب رقم الموبايل عشان نفرّق
     if(cands.length>1){
       if(phoneRow.style.display==='none'||!phoneIn){
@@ -4561,6 +5426,7 @@ window.myaccSetPassword=async function(){
 function acctRow(label,val){return `<div class="acc-row"><b>${label}</b><span>${val===''||val==null?'—':val}</span></div>`;}
 function myaccShowProfile(found){
   myaccCurrentId=found.id;
+  if(SECURE_MODE){startSensitiveListeners(true);loadMyDuesScoped(found.id);refreshMyClaims();}
   const now=new Date();
   const age=memberAgeYears(found);
   const nid=toEnDigits(found.nationalId).trim();
@@ -4572,6 +5438,11 @@ function myaccShowProfile(found){
   rows+=acctRow('الرقم القومي',nid.length>=4?'••••••••••'+esc(nid.slice(-4)):'');
   rows+=acctRow('تاريخ الميلاد',esc(found.dob));
   rows+=acctRow('العمر',age!==null?age+' سنة':'');
+  rows+=acctRow('تاريخ الانضمام',esc(memberJoinDate(found)));
+  rows+=acctRow('نقاط الموسم الحالي',seasonPoints(found));
+  rows+=acctRow('نقاط العام',annualPoints(found));
+  rows+=acctRow('وسام الإنجاز الدائم',honorPoints(found));
+  rows+=acctRow('نسبة التزام الزي بالموسم',uniformRate(found)+'%');
   rows+=acctRow('المرحلة الدراسية',esc(found.grade));
   rows+=acctRow('المجموعة',esc(found.group));
   rows+=acctRow('الطليعة',esc(found.patrol));
@@ -4580,7 +5451,7 @@ function myaccShowProfile(found){
   rows+=acctRow('التقييم (النجوم)',starsDisplay(found));
   rows+=acctRow('الدرجات',found.manualDegrees||0);
   if(PATROL_LEADER_POSITIONS.includes(found.position)){
-    rows+=acctRow('تقييم القيادة',('⭐'.repeat(found.leaderRating||0)+'🌟'.repeat(leaderBonusStarsOf(found)))||'—');
+    rows+=acctRow('تقييم القيادة',('⭐'.repeat(leaderEffRating(found))+'🌟'.repeat(leaderBonusStarsOf(found)))||'—');
     rows+=acctRow('درجات القيادة',found.leaderDegrees||0);
   }
   rows+=acctRow('الشارات ('+((found.badges||[]).length)+')',names(found.badges));
@@ -4590,14 +5461,15 @@ function myaccShowProfile(found){
   document.getElementById('myaccEmail').value=found.email||'';
   document.getElementById('myaccFb').value=found.facebook||'';
   document.getElementById('myaccAttCount').textContent=found.attendance||0;
+    (function(){const le=document.getElementById('myaccAttLog');if(!le)return;const ll=(found.attendanceLog||[]).slice().reverse().slice(0,10);le.innerHTML=ll.length?ll.map(function(l){return '<div style="display:flex;gap:6px;align-items:center;padding:6px 8px;border-bottom:1px solid var(--border);font-size:0.74rem">'+'<span>'+(l.excused?'🟡':(l.present?'✅':'❌'))+'</span><span style="flex:1;min-width:0">'+esc(l.date||'')+' · '+(l.excused?'بعذر':(l.present?'حضور':'غياب'))+'</span>'+'<span style="color:var(--muted)">'+esc(l.type||'')+(l.via==='qr'?' · QR':'')+(l.shirt?' 👕':'')+(l.scarf?' 🧣':'')+'</span></div>';}).join(''):'<div style="font-size:0.74rem;color:var(--muted)">لسه مفيش سجل حضور بتاريخ هنا.</div>';})();
   document.getElementById('myaccAbsCount').textContent=found.absence||0;
-  document.getElementById('myaccPointsVal').textContent=calcPoints(found);
+  document.getElementById('myaccPointsVal').textContent=seasonPoints(found);
   // ترتيبه داخل مرحلته (نفس منطق صفحة الترتيب: فئات مدمجة للبراعم والأشبال الصغار)
   const mixed=isMixedStage(found);
   const group=allMembers.filter(m=>clubOf(m)===clubOf(found)&&(mixed
     ?(isMixedStage(m)&&((found.role==='برعم')===(m.role==='برعم')))
     :(!isMixedStage(m)&&m.gender===found.gender&&m.role===found.role)));
-  const ranked=group.map(m=>({id:m.id,points:calcPoints(m)})).sort((a,b)=>b.points-a.points);
+  const ranked=group.map(m=>({id:m.id,points:seasonPoints(m)})).sort((a,b)=>b.points-a.points);
   const myRank=ranked.findIndex(m=>m.id===found.id)+1;
   document.getElementById('myaccRankRow').textContent=myRank>0?`ترتيبك في مرحلتك: #${myRank} من ${ranked.length}`:'';
   const avImg=document.getElementById('myaccAvatarPrev');
@@ -4618,10 +5490,10 @@ async function checkMyaccAchievements(found){
   if(banner){banner.style.display='none';banner.textContent='';}
   const lastR=found.lastSeenRating||0, lastD=found.lastSeenDegrees||0;
   const curR=found.rating||0, curD=found.manualDegrees||0;
-  const lastBonus=Math.floor(lastD/10), curBonus=Math.floor(curD/10);
+  const lastBonus=starSplit(lastR,lastD).bonus, curBonus=starSplit(curR,curD).bonus;
   const parts=[];
   if(curBonus>lastBonus) parts.push(`🎉 مبروك! خدت ${curBonus-lastBonus} نجمة إضافية تلقائية جديدة 🌟`);
-  else if(curR>lastR) parts.push(`🌟 مبروك! تقييمك ارتفع لـ ${curR} نجوم`);
+  else if(starSplit(curR,curD).base>starSplit(lastR,lastD).base) parts.push(`🌟 مبروك! تقييمك ارتفع لـ ${starSplit(curR,curD).base} نجوم`);
   if(curD>lastD) parts.push(`➕ درجاتك زادت! دلوقتي عندك ${curD} درجة`);
   if(parts.length && banner){
     banner.textContent=parts.join(' · ');
@@ -4732,7 +5604,7 @@ function renderAdmTasks(){
     const owner=t.owner?`👤 ${esc(t.owner)}`:'';
     const status=STATUS_LABELS[t.status||'pending'];
     const next=STATUS_NEXT[t.status||'pending'];
-    const isMine=isPatrol&&currentAdmin&&t.creatorId===currentAdmin.id;
+    const isMine=isPatrol&&taskIsMine(t);
     const canManage=!isPatrol||isMine;
     const patrolTag=t.patrol?` <span style="font-size:0.68rem;color:var(--cyan)">· طليعة ${esc(t.patrol)}</span>`:'';
     return `<div style="padding:12px;background:var(--bg2);border-radius:12px;margin-bottom:10px;border:1px solid var(--border)">
@@ -4762,6 +5634,7 @@ window.broadcastTaskWA=function(){
   window.open(`https://wa.me/${phones[0]}?text=${msg}`,'_blank');
   toast('تم نسخ الأرقام — أرسل للقائمة ✅','ok');
 };
+function taskIsMine(t){if(!t||!currentAdmin)return false;if(t.creatorId===currentAdmin.id)return true;return !!(auth.currentUser&&t.creatorId===auth.currentUser.uid);}
 window.addTask=async function(){
   const title=document.getElementById('taskTitle').value.trim();
   if(!title){toast('اكتب عنوان المهمة ⚠️','err');return;}
@@ -4773,7 +5646,7 @@ window.addTask=async function(){
   const taskRef=await addDoc(TC,{
     title,desc,due,owner,status:'pending',createdAt:serverTimestamp(),
     patrol,
-    creatorId:currentAdmin?currentAdmin.id:null,
+    creatorId:(auth.currentUser?auth.currentUser.uid:(currentAdmin?currentAdmin.id:null)),
     creatorName:currentAdmin?currentAdmin.name:null
   });
   // Auto-publish as announcement so all members see the new task
@@ -4799,7 +5672,7 @@ window.updTaskStatus=async function(id,status){
   const isPatrol=currentAdmin&&currentAdmin.role==='patrol';
   if(isPatrol){
     const t=tasks.find(x=>x.id===id);
-    if(!t||t.creatorId!==currentAdmin.id){toast('يمكنك تعديل مهامك فقط ⚠️','err');return;}
+    if(!taskIsMine(t)){toast('يمكنك تعديل مهامك فقط ⚠️','err');return;}
   }
   await updateDoc(doc(db,'tasks',id),{status});
 };
@@ -4807,7 +5680,7 @@ window.delTask=async function(id){
   const isPatrol=currentAdmin&&currentAdmin.role==='patrol';
   if(isPatrol){
     const t=tasks.find(x=>x.id===id);
-    if(!t||t.creatorId!==currentAdmin.id){toast('يمكنك حذف مهامك فقط ⚠️','err');return;}
+    if(!taskIsMine(t)){toast('يمكنك حذف مهامك فقط ⚠️','err');return;}
   }
   if(!confirm('حذف المهمة؟'))return;
   await deleteDoc(doc(db,'tasks',id));
@@ -4906,7 +5779,7 @@ window.exportAttendance=function(){
   const rows=[['الاسم','التاريخ','نوع النشاط','الحضور']];
   members.forEach(m=>{
     (m.attendanceLog||[]).forEach(l=>{
-      rows.push([m.name||'',l.date||'',l.type||'',l.present?'حضور':'غياب']);
+      rows.push([m.name||'',l.date||'',l.type||'',l.excused?'بعذر':(l.present?'حضور':'غياب')]);
     });
   });
   if(rows.length===1){toast('لا يوجد سجل حضور بعد ⚠️','err');return;}
@@ -4943,9 +5816,10 @@ function buildPatrolReportData(){
       const mm=parts[1].padStart(2,'0'), yy=parts[2];
       return `${yy}-${mm}`===month;
     });
-    const att=log.filter(l=>l.present).length;
-    const abs=log.filter(l=>!l.present).length;
-    return {name:m.name,role:m.role||'',position:m.position||'',degrees:m.manualDegrees||0,stars:starsDisplay(m),att,abs,badges:(m.badges||[]).length};
+    const att=log.filter(l=>l.present&&!l.excused).length;
+    const abs=log.filter(l=>!l.present&&!l.excused).length;
+    const exc=log.filter(l=>l.excused).length;
+    return {name:m.name,role:m.role||'',position:m.position||'',degrees:m.manualDegrees||0,stars:starsDisplay(m),att,abs,exc,badges:(m.badges||[]).length};
   });
   const pr=patrolRatings[pkey(patrol)]||{rating:0,degrees:0};
   return {patrol,monthLabel,rows,patrolStars:patrolStarsDisplay(patrol),patrolDegrees:pr.degrees||0};
@@ -4968,8 +5842,8 @@ window.printPatrolReport=function(){
     <h1>🏕️ تقرير طليعة ${data.patrol}</h1>
     <div class="meta">الفترة: ${data.monthLabel} · تقييم الطليعة: ${data.patrolStars} · درجات الطليعة: ${data.patrolDegrees}</div>
     <table>
-      <tr><th>الاسم</th><th>الرتبة</th><th>الصفة</th><th>التقييم</th><th>الدرجات</th><th>حضور</th><th>غياب</th><th>الشارات</th></tr>
-      ${data.rows.map(r=>`<tr><td>${r.name}</td><td>${r.role}</td><td>${r.position}</td><td>${r.stars}</td><td>${r.degrees}</td><td>${r.att}</td><td>${r.abs}</td><td>${r.badges}</td></tr>`).join('')}
+      <tr><th>الاسم</th><th>الرتبة</th><th>الصفة</th><th>التقييم</th><th>الدرجات</th><th>حضور</th><th>غياب</th><th>بعذر</th><th>الشارات</th></tr>
+      ${data.rows.map(r=>`<tr><td>${r.name}</td><td>${r.role}</td><td>${r.position}</td><td>${r.stars}</td><td>${r.degrees}</td><td>${r.att}</td><td>${r.abs}</td><td>${r.exc||0}</td><td>${r.badges}</td></tr>`).join('')}
     </table>
     <div class="summary">إجمالي الأعضاء: ${data.rows.length}</div>
     <script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script>
@@ -4978,8 +5852,8 @@ window.printPatrolReport=function(){
 };
 window.exportPatrolReportCSV=function(){
   const data=buildPatrolReportData();if(!data)return;
-  const rows=[['الاسم','الرتبة','الصفة','التقييم','الدرجات','حضور','غياب','الشارات']];
-  data.rows.forEach(r=>rows.push([r.name,r.role,r.position,r.stars,r.degrees,r.att,r.abs,r.badges]));
+  const rows=[['الاسم','الرتبة','الصفة','التقييم','الدرجات','حضور','غياب','بعذر','الشارات']];
+  data.rows.forEach(r=>rows.push([r.name,r.role,r.position,r.stars,r.degrees,r.att,r.abs,r.exc||0,r.badges]));
   const csv=rows.map(r=>r.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(',')).join('\n');
   const bom='\uFEFF';
   const blob=new Blob([bom+csv],{type:'text/csv;charset=utf-8'});
@@ -5212,5 +6086,34 @@ window.doUpdate=function(){window.location.reload(true);};
 document.getElementById('aDate').value=new Date().toISOString().split('T')[0];
 document.getElementById('evtDate').value=new Date().toISOString().split('T')[0];
 </script>
+<style id="sea-fix-v5">
+html,body{overflow-x:hidden;max-width:100%}
+body{width:100%}
+.app,.wrap,.sec,.asec,.card,.nh-wrap{max-width:100%}
+.wrap{width:100%}
+img,video,iframe{max-width:100%}
+input,select,textarea{min-width:0;max-width:100%}
+.sitem-info,.hof-wi,.acc-row span{min-width:0}
+.sitem-title,.sitem-sub,.hof-wn{overflow-wrap:anywhere}
+.fr2>*{min-width:0}
+.fr2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sbar,.igrid,.hof-grid,.album-grid,.perm-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.igrid,.hof-grid,.perm-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#lDobD,#lDobM,#lDobY{min-width:0}
+.sea-bottom-nav{left:0;right:0;width:100%}
+.toast{max-width:92vw;box-sizing:border-box}
+@media(max-width:900px){
+input,select,textarea{font-size:16px!important}
+.wrap{padding-left:10px;padding-right:10px}
+.card{padding:14px 12px}
+}
+</style>
+<div class="sea-bottom-nav" id="seaBottomNav">
+  <button type="button" class="sea-btab" data-btab="chat" onclick="goTab('chat')"><span class="sea-bicon">💬</span><span>شات</span></button>
+  <button type="button" class="sea-btab" data-btab="myacc" onclick="goTab('myacc')"><span class="sea-bicon">👤</span><span>حسابي</span></button>
+  <button type="button" class="sea-btab" data-btab="rank" onclick="goTab('rank')"><span class="sea-bicon">🏆</span><span>الترتيب</span></button>
+  <button type="button" class="sea-btab" data-btab="calendar" onclick="goTab('calendar')"><span class="sea-bicon">📅</span><span>التقويم</span></button>
+  <button type="button" class="sea-btab on" data-btab="ann" onclick="goTab('ann')"><span class="sea-bicon">🏠</span><span>الرئيسية</span></button>
+</div>
 </body>
 </html>
