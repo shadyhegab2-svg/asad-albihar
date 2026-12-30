@@ -551,6 +551,18 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
 .sea-btab.on .sea-bicon{transform:scale(1.14)}
 }
 @media(max-width:380px){.sea-tiles{grid-template-columns:repeat(2,1fr)}}
+.fa-emerg{background:linear-gradient(135deg,#c0392b,#922b21);color:#fff;border-radius:18px;padding:14px;margin-bottom:12px;min-width:0}
+.fa-calls{display:flex;gap:8px;flex-wrap:wrap}
+.fa-call{flex:1;min-width:100px;text-align:center;background:#fff;color:#c0392b;border-radius:50px;padding:9px 6px;font-weight:900;font-size:.8rem;text-decoration:none}
+.fa-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px;min-width:0}
+.fa-chip{background:#eef7ff;border:2px solid #cfe9fb;color:#0d2b5c;border-radius:50px;padding:7px 14px;font-family:Cairo,sans-serif;font-weight:800;font-size:.76rem;cursor:pointer}
+.fa-chip.on{background:#104b9e;border-color:#104b9e;color:#fff}
+.fa-card{background:#fff;border:2px solid #cfe6f8;border-radius:16px;padding:14px;margin-bottom:12px;min-width:0}
+.fa-card.hide{display:none}
+.fa-card h4{margin:0 0 8px;color:#0d2b5c;font-size:.95rem;line-height:1.6}
+.fa-card ul{margin:0;padding-inline-start:20px;line-height:1.95;font-size:.83rem;color:#2c3e50}
+.fa-card li{overflow-wrap:anywhere}
+.fa-warn{border-color:#f5b041;background:#fef9e7}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
 </head>
@@ -602,6 +614,7 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
       <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('register')">📝 تسجيل الانضمام</button>
       <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('album')">📸 الألبوم</button>
       <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('tasks')">📋 المهام</button>
+      <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('firstaid')">🩹 الإسعافات الأولية</button>
       <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('honor')">🏆 لوحة الشرف</button>
       <button class="nh-dropdown-item" onclick="toggleHamMenu();goTab('rank')">📊 الترتيب</button>
     </div>
@@ -772,7 +785,7 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
         <div class="sea-tiles">
           <button type="button" class="sea-tile" onclick="goTab('calendar')"><span class="sea-tile-icon">⚓</span><span>الأنشطة البحرية</span></button>
           <button type="button" class="sea-tile" onclick="goTab('album')"><span class="sea-tile-icon">⛺</span><span>المخيمات والرحلات</span></button>
-          <button type="button" class="sea-tile" onclick="goTab('tasks')"><span class="sea-tile-icon">🩹</span><span>الإسعافات الأولية</span></button>
+          <button type="button" class="sea-tile" onclick="goTab('firstaid')"><span class="sea-tile-icon">🩹</span><span>الإسعافات الأولية</span></button>
           <button type="button" class="sea-tile" onclick="goTab('honor')"><span class="sea-tile-icon">🏆</span><span>الإنجازات ولوحة الشرف</span></button>
         </div>
       </div>
@@ -1001,6 +1014,145 @@ body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);min-h
         <div class="card">
           <div class="card-head">📋 المهام</div>
           <div id="tasksList"><div class="empty"><span>📋</span>لا توجد مهام بعد</div></div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- FIRST AID (الإسعافات الأولية) -->
+    <div id="sec-firstaid" class="sec">
+      <div class="page">
+        <div class="fa-emerg">
+          <div style="font-weight:900;font-size:1rem;margin-bottom:4px">🚨 حالة طارئة؟</div>
+          <div style="font-size:.82rem;line-height:1.9;margin-bottom:10px">أمّن المكان الأول ونادِ قائد النشاط، وكلم الإسعاف فورًا. ما تحركش مصاب عنده إصابة في الرأس أو العمود الفقري إلا لو في خطر فوري حواليه.</div>
+          <div class="fa-calls">
+            <a class="fa-call" href="tel:123">🚑 الإسعاف 123</a>
+            <a class="fa-call" href="tel:122">🚔 النجدة 122</a>
+            <a class="fa-call" href="tel:180">🚒 المطافئ 180</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head">🩹 الإسعافات الأولية</div>
+          <p style="font-size:.8rem;color:var(--muted);line-height:1.9;margin:0 0 4px">إرشادات عملية للتصرف الأولي لحد وصول المساعدة المتخصصة — للكشافين والقادة في الأنشطة والرحلات. اختار النوع تحت عشان توصل بسرعة.</p>
+          <div class="fa-chips">
+            <button type="button" class="fa-chip on" onclick="faFilter('all',this)">الكل</button>
+            <button type="button" class="fa-chip" onclick="faFilter('emergency',this)">🚨 طوارئ</button>
+            <button type="button" class="fa-chip" onclick="faFilter('bleeding',this)">🩸 جروح ونزيف</button>
+            <button type="button" class="fa-chip" onclick="faFilter('burns',this)">🔥 حروق</button>
+            <button type="button" class="fa-chip" onclick="faFilter('heat',this)">☀️ حر وجفاف</button>
+            <button type="button" class="fa-chip" onclick="faFilter('bones',this)">🦴 كسور والتواء</button>
+            <button type="button" class="fa-chip" onclick="faFilter('water',this)">🌊 بحر وقناديل</button>
+            <button type="button" class="fa-chip" onclick="faFilter('bites',this)">🐍 لدغات</button>
+          </div>
+          <div class="fa-card" data-fa-cat="emergency">
+            <h4>🚨 شخص فاقد للوعي ومش بيتنفس طبيعي (إنعاش قلبي رئوي)</h4>
+            <ul>
+              <li>اتأكد إن المكان آمن، ونادِ على المصاب وهز كتفه برفق. لو ما ردش: نادِ حد يساعدك وكلم الإسعاف 123 فورًا.</li>
+              <li>افتح مجرى الهواء بإمالة الرأس للخلف ورفع الذقن، وبص واسمع وحس النفس 10 ثواني.</li>
+              <li>لو مش بيتنفس: ابدأ ضغطات صدر في نص الصدر — اضغط قوي وسريع من 100 لـ 120 ضغطة في الدقيقة (عمق حوالي 5-6 سم للبالغ) من غير ما توقف.</li>
+              <li>استمر لحد ما توصل الإسعاف، أو المصاب يبدأ يتنفس أو يتحرك، أو تتعب وحد تاني يكمل مكانك. لو مدرب على النفخ الصناعي اعمله بين الضغطات.</li>
+            </ul>
+          </div>
+          <div class="fa-card" data-fa-cat="emergency">
+            <h4>🚨 اختناق بجسم غريب</h4>
+            <ul>
+              <li>لو بيكح وبيعرف يتكلم أو يعيط: سيبه يكح براحته وشجعه، وراقبه عن قرب.</li>
+              <li>لو مش قادر يتنفس أو يتكلم: انحني بيه من وسطه واديله 5 ضربات قوية بين لوحي الكتف بكعب الإيد.</li>
+              <li>لو لسه مسدود: 5 ضغطات على البطن (من فوق السرة وتحت عظمة الصدر) شد لجوّه ولفوق. كرر الدورة وكلم الإسعاف 123.</li>
+            </ul>
+          </div>
+          <div class="fa-card" data-fa-cat="emergency heat">
+            <h4>😵 إغماء</h4>
+            <ul>
+              <li>رقّده على ظهره وارفع رجليه، وفك أي هدوم ضيقة، وهوّي المكان حواليه.</li>
+              <li>ما تأكلوش ولا تشربه لحد ما يفوق تمامًا.</li>
+              <li>لو ما فاقش في خلال دقيقة، أو عنده ألم صدر أو ضيق نفس أو إصابة في الرأس: كلم الإسعاف 123 فورًا.</li>
+            </ul>
+          </div>
+
+          <div class="fa-card" data-fa-cat="bleeding">
+            <h4>🩸 نزيف وجروح</h4>
+            <ul>
+              <li>البس جوانتي لو متاح، واضغط على الجرح بقطعة شاش أو قماش نضيف ضغط ثابت من 10 لـ 15 دقيقة — ما تشيلش القماش كل شوية تبص.</li>
+              <li>ارفع الطرف المصاب فوق مستوى القلب وخلي المصاب هادي ومستلقي لو النزيف كبير.</li>
+              <li>بعد ما يقف النزيف غطي الجرح بضمادة نضيفة. جرح عميق أو فيه جسم غريب عالق: ما تشيلوش واضغط حواليه وانقله للمستشفى.</li>
+              <li>نزيف شديد من طرف ما وقفش بالضغط: اربط رباط ضاغط فوق الجرح واكتب وقت الربط، وانقل المصاب للمستشفى فورًا.</li>
+            </ul>
+          </div>
+          <div class="fa-card" data-fa-cat="burns">
+            <h4>🔥 حروق</h4>
+            <ul>
+              <li>برد الحرق بميه جارية فاترة من 10 لـ 20 دقيقة. ما تحطش تلج مباشر على الحرق.</li>
+              <li>ما تحطش معجون أسنان أو زبدة أو أي خلطات على الحرق.</li>
+              <li>شيل الخواتم والساعات والإكسسوارات من الإيد المصابة قبل ما تورم، وغطي الحرق بشاش نضيف أو قماش مبلول.</li>
+              <li>حروق كبيرة، أو في الوش والإيدين والمفاصل، أو لطفل: مستشفى فورًا.</li>
+            </ul>
+          </div>
+          <div class="fa-card" data-fa-cat="heat">
+            <h4>☀️ إجهاد حراري وضربة شمس وحروق شمس</h4>
+            <ul>
+              <li>انقل المصاب للظل، فك هدومه التقيلة، وخليه يرتاح ويشرب ميه باردة بشويش على دفعات.</li>
+              <li>اعمل كمادات باردة على الرقبة وتحت الإبط وبين الفخدين، وهوي مكانه بمروحة أو تهوية كويسة.</li>
+              <li>علامات الخطر (تشوش، إغماء، سخونية عالية، جلد سخن وجاف ووقف العرق): دي ممكن تكون ضربة شمس — برد جسمه بسرعة وكلم الإسعاف 123 وانقله للمستشفى.</li>
+              <li>حروق الشمس: كمادات باردة وكريم مرطب وميه كتير، وتجنب الشمس لحد ما الجلد يهدى.</li>
+            </ul>
+          </div>
+
+          <div class="fa-card" data-fa-cat="bones">
+            <h4>🦴 كسور والتواء وخلع</h4>
+            <ul>
+              <li>ثبّت العضو المصاب في الوضع اللي لقيته عليه بجبيرة من عصاية أو مجلة ملفوفة ورباط — من غير ما تحاول ترجّع العظم لمكانه.</li>
+              <li>حط كمادات تلج على الورم 15 دقيقة كل مرة (وحط حاجز قماش بين التلج والجلد)، وارفع العضو لو تقدر.</li>
+              <li>ما تخليش المصاب يمشي أو يحمّل على العضو المصاب لنقله.</li>
+              <li>إصابة في الرأس أو الرقبة أو الظهر: ثبّت الرأس والرقبة في مكانهم وما تحركش المصاب إلا لو في خطر فوري — وكلم الإسعاف.</li>
+            </ul>
+          </div>
+          <div class="fa-card" data-fa-cat="water">
+            <h4>🌊 غرق — بعد الإنقاذ</h4>
+            <ul>
+              <li>طلّعه من الميه بأمان من غير ما تعرض نفسك للخطر، وافتح مجرى الهواء (شيل أي عوالق من بقه).</li>
+              <li>لو مش بيتنفس: ابدأ الإنعاش القلبي الرئوي وكلم الإسعاف 123 — ولو معاك حد يبدأ الإنعاش وحد تاني يكلم الإسعاف.</li>
+              <li>لو بيتنفس: رقّده على جنبه وغطيه ودفيه، وخليك جنبه لحد الإسعاف.</li>
+              <li>لازم يروح المستشفى حتى لو فاق وبقى كويس — مشاكل التنفس ممكن تظهر بعد ساعات.</li>
+            </ul>
+          </div>
+          <div class="fa-card" data-fa-cat="water">
+            <h4>🌊 لدغات قناديل البحر</h4>
+            <ul>
+              <li>اطلع من الميه فورًا، واشطف مكان اللدغة بميه بحر (مش ميه عذبة) عشان ما تنشطش الخلايا اللاسعة.</li>
+              <li>ابعد أي لوامس لازقة بملقاط أو عود خشب — ما تلمسهاش بإيدك وما تحكش برمل.</li>
+              <li>كمادات سخنة على مكان اللدغة بتخفف الوجع. ما تحطش بول أو ليمون أو خلطات بلدية.</li>
+              <li>صعوبة تنفس، تورم في الوش أو الشفايف، وجع شديد أو دوخة: إسعاف ومستشفى فورًا.</li>
+            </ul>
+          </div>
+          <div class="fa-card" data-fa-cat="bites">
+            <h4>🐍 لدغات ثعابين وعقارب ونحل</h4>
+            <ul>
+              <li>ثعابين وعقارب: هدّي المصاب تمامًا وثبّت الطرف المصاب وخلّيه تحت مستوى القلب. ما تمصش السم وما تربطش الرباط جامد وما تحطش تلج على اللدغة. انقله للمستشفى بسرعة ولاحظ وقت اللدغة وحاول تفتكر شكل الثعبان من بعيد.</li>
+              <li>نحل ودبابير: شيل الإبرة بملقاط أو بحافة كارت، اغسل المكان بميه وصابون، وحط تلج على التورم.</li>
+              <li>تورم في الوش أو الشفايف، صعوبة تنفس، أو دوخة بعد أي لدغة: إسعاف 123 فورًا — دي ممكن تكون حساسية شديدة.</li>
+            </ul>
+          </div>
+
+          <div class="fa-card">
+            <h4>🧰 شنطة الإسعافات الأولية للنشاط</h4>
+            <ul>
+              <li>جوانتيات استعمال مرة، شاش معقم بكل الأحجام، ولفائف شاش ورباط ضاغط، ولاصق طبي.</li>
+              <li>مطهر للجروح، ومحلول ملحي لغسيل العيون والجروح، وملقاط ومقص وملقاط إبر.</li>
+              <li>كمادات باردة فورية، وجبيرة قابلة للتشكيل أو بديلها عيدان خشب، وبطانية طوارئ فويل.</li>
+              <li>ترمومتر، وكريم مهدئ لحروق الشمس، ودبوس أمان وعصيان تثبيت.</li>
+              <li>ورقة وقلم لتسجيل: اسم المصاب، إيه اللي حصل، الساعة كام، والتصرف اللي اتعمل — وده بيفرق جدًا مع الإسعاف والمستشفى.</li>
+            </ul>
+          </div>
+          <div class="fa-card fa-warn">
+            <h4>⚠️ علامات خطر — مستشفى فورًا</h4>
+            <ul>
+              <li>نزيف ما وقفش، فقدان وعي، صعوبة تنفس، ألم في الصدر، كسر أو التواء شكل العضو باين فيه.</li>
+              <li>حرق كبير أو في الوش والإيدين، لدغة ثعبان أو عقرب، إصابة في الرأس، أو علامات ضربة شمس.</li>
+              <li>أي غريق حتى لو فاق، وأي طفل إصابته كبيرة أو حالته بتسوء بسرعة.</li>
+            </ul>
+            <p style="font-size:.78rem;color:#7a5b00;line-height:1.9;margin:10px 0 0">الصفحة دي إرشادات تعليمية عامة للتصرف الأولي لحد وصول مساعدة متخصصة، ولا تغني عن دورة إسعافات أولية معتمدة أو استشارة طبيب.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -1842,9 +1994,9 @@ window.goTab=function(t){
   document.querySelectorAll('.sec').forEach(s=>s.classList.remove('on'));
   document.querySelectorAll('.ntab').forEach(b=>b.classList.remove('on'));
   document.getElementById('sec-'+t).classList.add('on');
-  const tabs=['ann','leaders','patrolLeaders','members','register','chat','album','calendar','honor','rank','tasks','myacc','admin'];
+  const tabs=['ann','leaders','patrolLeaders','members','register','chat','album','calendar','honor','rank','tasks','myacc','admin','firstaid'];
   const idx=tabs.indexOf(t);
-  if(idx>=0) document.querySelectorAll('.ntab')[idx].classList.add('on');
+  if(idx>=0&&document.querySelectorAll('.ntab')[idx]) document.querySelectorAll('.ntab')[idx].classList.add('on');
   if(t==='chat'){renderContactDirect();document.getElementById('chatBadge').style.display='none';}
   if(t==='album') renderAlbum();
   if(t==='calendar') renderCalendar();
@@ -1854,6 +2006,14 @@ window.goTab=function(t){
   if(typeof syncBottomNav==='function')syncBottomNav(t);
 };
 
+
+window.faFilter=function(cat,btn){
+  document.querySelectorAll('.fa-chip').forEach(function(c){c.classList.toggle('on',c===btn);});
+  document.querySelectorAll('[data-fa-cat]').forEach(function(card){
+    var cats=(card.getAttribute('data-fa-cat')||'').split(' ');
+    card.classList.toggle('hide',!(cat==='all'||cats.indexOf(cat)>=0));
+  });
+};
 window.goAdm=function(t){
   document.querySelectorAll('.asec').forEach(s=>s.classList.remove('on'));
   document.querySelectorAll('.atab').forEach(b=>b.classList.remove('on'));
